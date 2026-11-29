@@ -1,0 +1,55 @@
+{
+  "name": "maps.reverse_geocode",
+  "operation": "reverseGeocode",
+  "request": {
+    "method": "GET",
+    "path": "/v1/geocode/reverse",
+    "query": {
+      "latitude": 30.0451,
+      "longitude": 31.2362
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-bardiya-request-id": "req_fixture_reverse_0001"
+    },
+    "body": {
+      "country_code": "EG",
+      "latitude": 30.0451,
+      "longitude": 31.2362,
+      "formatted_address": "Downtown, Cairo (near Cafe Misr, 118m)",
+      "components": {
+        "country": "مصر",
+        "governorate": "Cairo",
+        "city_or_center": "Cairo",
+        "district": "Downtown"
+      },
+      "nearest_landmark": {
+        "name": "Cafe Misr",
+        "category": "cafe",
+        "category_ar": "مقهى",
+        "distance_m": 118
+      },
+      "administrative_areas": [
+        {
+          "name": "Cairo",
+          "subtype": "governorate",
+          "distance_m": 0
+        }
+      ],
+      "nearby_landmarks": [
+        {
+          "id": "overture:eg:place:1001",
+          "name": "Cafe Misr",
+          "category": "cafe",
+          "latitude": 30.0451,
+          "longitude": 31.2362,
+          "distance_m": 118
+        }
+      ],
+      "engine": "reverse-geocoding-v1"
+    }
+  }
+}

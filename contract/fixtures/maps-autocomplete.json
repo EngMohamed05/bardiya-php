@@ -1,0 +1,50 @@
+{
+  "name": "maps.autocomplete",
+  "operation": "autocompletePlaces",
+  "request": {
+    "method": "GET",
+    "path": "/v1/places/autocomplete",
+    "query": {
+      "q": "cafe mi",
+      "latitude": 30.0444,
+      "longitude": 31.2357,
+      "limit": 2
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-bardiya-request-id": "req_fixture_autocomplete_0001"
+    },
+    "body": {
+      "query": "cafe mi",
+      "suggestions": [
+        {
+          "id": "overture:eg:place:1001",
+          "name": "Cafe Misr",
+          "category": "cafe",
+          "category_ar": "مقهى",
+          "coordinate": {
+            "longitude": 31.2362,
+            "latitude": 30.0451
+          },
+          "score": 0.97,
+          "distance_m": 118
+        },
+        {
+          "id": "overture:eg:place:1003",
+          "name": "Cafe Milano",
+          "category": "cafe",
+          "category_ar": "مقهى",
+          "coordinate": {
+            "longitude": 31.2401,
+            "latitude": 30.0462
+          },
+          "score": 0.93,
+          "distance_m": 402
+        }
+      ]
+    }
+  }
+}

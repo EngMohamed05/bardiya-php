@@ -1,0 +1,36 @@
+{
+  "name": "maps.error_rate_limited",
+  "operation": "searchPlaces",
+  "request": {
+    "method": "GET",
+    "path": "/v1/places/search",
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "response": {
+    "status": 429,
+    "headers": {
+      "content-type": "application/json",
+      "retry-after": "12",
+      "x-ratelimit-limit": "600",
+      "x-ratelimit-remaining": "0",
+      "x-ratelimit-reset": "12",
+      "x-bardiya-request-id": "req_fixture_429_0001"
+    },
+    "body": {
+      "error": {
+        "code": "rate_limited",
+        "message": "Maps request rate limit exceeded.",
+        "details": {},
+        "request_id": "req_fixture_429_0001"
+      }
+    }
+  },
+  "expect": {
+    "error_type": "BardiyaApiError",
+    "status": 429,
+    "code": "rate_limited",
+    "retry_after_ms": 12000
+  }
+}

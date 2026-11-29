@@ -1,0 +1,48 @@
+{
+  "name": "maps.coordinate_precision",
+  "operation": "searchPlaces",
+  "request": {
+    "method": "GET",
+    "path": "/v1/places/search",
+    "query": {
+      "q": "precision probe",
+      "latitude": 30.044437,
+      "longitude": 31.235701
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-bardiya-request-id": "req_fixture_precision_0001"
+    },
+    "body": {
+      "query": "precision probe",
+      "count": 1,
+      "language": "en",
+      "results": [
+        {
+          "id": "overture:eg:place:precision",
+          "name": "Precision Probe",
+          "category": "cafe",
+          "latitude": 30.044437,
+          "longitude": 31.235701,
+          "distance_m": 0.001,
+          "confidence": 0.123456789,
+          "coordinate": {
+            "longitude": 31.235701,
+            "latitude": 30.044437
+          }
+        }
+      ]
+    }
+  },
+  "expect": {
+    "note": "Six decimal places must survive parsing in every SDK. Float32 changes these values; this fixture asserts float64 preservation, not a measured positional-error magnitude.",
+    "longitude": 31.235701,
+    "latitude": 30.044437,
+    "distance_m": 0.001,
+    "confidence": 0.123456789,
+    "coordinate_order": ["longitude", "latitude"]
+  }
+}

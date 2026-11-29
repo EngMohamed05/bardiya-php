@@ -1,0 +1,42 @@
+{
+  "name": "maps.forward_geocode",
+  "operation": "forwardGeocode",
+  "request": {
+    "method": "GET",
+    "path": "/v1/geocode",
+    "query": {
+      "address": "12 Talaat Harb Cairo",
+      "limit": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-bardiya-request-id": "req_fixture_geocode_0001"
+    },
+    "body": {
+      "query": "12 Talaat Harb Cairo",
+      "mode": "address",
+      "count": 1,
+      "message": null,
+      "results": [
+        {
+          "id": "address:9f2c1a7b3d4e5f60",
+          "name": "Talaat Harb",
+          "kind": "address",
+          "category": "validated_address",
+          "category_ar": "عنوان موثّق",
+          "latitude": 30.0451,
+          "longitude": 31.2362,
+          "street": "Talaat Harb",
+          "city": "Cairo",
+          "district": "Downtown",
+          "governorate": "Cairo",
+          "proximity_m": 12,
+          "confidence": 0.88
+        }
+      ]
+    }
+  }
+}

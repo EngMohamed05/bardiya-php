@@ -1,0 +1,45 @@
+{
+  "name": "maps.directions",
+  "operation": "directions",
+  "request": {
+    "method": "POST",
+    "path": "/v1/directions",
+    "body": {
+      "origin": { "longitude": 31.2357, "latitude": 30.0444 },
+      "destination": { "longitude": 31.3209, "latitude": 30.0626 },
+      "profile": "driving"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-bardiya-request-id": "req_fixture_directions_0001"
+    },
+    "body": {
+      "code": "Ok",
+      "profile": "driving",
+      "routes": [
+        {
+          "distance": 12480.4,
+          "duration": 1120.7,
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [31.2357, 30.0444],
+              [31.3209, 30.0626]
+            ]
+          },
+          "weight": 1120.7,
+          "weight_name": "duration",
+          "legs": []
+        }
+      ],
+      "waypoints": [
+        { "name": "", "location": [31.2357, 30.0444], "distance": 3.2 },
+        { "name": "", "location": [31.3209, 30.0626], "distance": 5.1 }
+      ],
+      "engine": "osrm-v1"
+    }
+  }
+}

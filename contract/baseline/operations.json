@@ -1,0 +1,478 @@
+{
+  "api_version": "v1",
+  "contract_version": "1.1.0",
+  "operations": [
+    {
+      "method": "POST",
+      "operation_id": "sendLocationWithIngestCredential",
+      "path": "/api/v1/tracking/sessions/{session_id}/locations",
+      "plane": "core",
+      "security": "IngestCredential",
+      "server_operation_id": "handle_ingest_location_api_v1_tracking_sessions__session_id__locations_post",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "sendLocationBatchWithIngestCredential",
+      "path": "/api/v1/tracking/sessions/{session_id}/locations/batch",
+      "plane": "core",
+      "security": "IngestCredential",
+      "server_operation_id": "handle_ingest_batch_api_v1_tracking_sessions__session_id__locations_batch_post",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "directions",
+      "path": "/v1/directions",
+      "plane": "core",
+      "security": "MapsApiKey",
+      "server_operation_id": "public_directions_v1_directions_post",
+      "tags": [
+        "Directions"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "distanceMatrix",
+      "path": "/v1/distance-matrix",
+      "plane": "core",
+      "security": "MapsApiKey",
+      "server_operation_id": "public_distance_matrix_v1_distance_matrix_post",
+      "tags": [
+        "Distance Matrix"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "forwardGeocode",
+      "path": "/v1/geocode",
+      "plane": "core",
+      "security": "MapsApiKey",
+      "server_operation_id": "public_forward_geocode_v1_geocode_get",
+      "tags": [
+        "Geocoding"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "reverseGeocode",
+      "path": "/v1/geocode/reverse",
+      "plane": "core",
+      "security": "MapsApiKey",
+      "server_operation_id": "public_reverse_geocode_v1_geocode_reverse_get",
+      "tags": [
+        "Geocoding"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "healthLive",
+      "path": "/v1/health/live",
+      "plane": "core",
+      "security": "MapsApiKey",
+      "server_operation_id": "public_health_live_v1_health_live_get",
+      "tags": [
+        "Health"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "healthReady",
+      "path": "/v1/health/ready",
+      "plane": "core",
+      "security": "MapsApiKey",
+      "server_operation_id": "public_health_ready_v1_health_ready_get",
+      "tags": [
+        "Health"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "autocompletePlaces",
+      "path": "/v1/places/autocomplete",
+      "plane": "core",
+      "security": "MapsApiKey",
+      "server_operation_id": "public_place_autocomplete_v1_places_autocomplete_get",
+      "tags": [
+        "Places"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "searchPlaces",
+      "path": "/v1/places/search",
+      "plane": "core",
+      "security": "MapsApiKey",
+      "server_operation_id": "public_place_search_v1_places_search_get",
+      "tags": [
+        "Places"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "getPlace",
+      "path": "/v1/places/{place_id}",
+      "plane": "core",
+      "security": "MapsApiKey",
+      "server_operation_id": "public_place_details_v1_places__place_id__get",
+      "tags": [
+        "Places"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "getStyle",
+      "path": "/v1/style.json",
+      "plane": "core",
+      "security": "MapsApiKey",
+      "server_operation_id": "public_style_v1_style_json_get",
+      "tags": [
+        "Maps"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "getTile",
+      "path": "/v1/tiles/{source}/{z}/{x}/{y}",
+      "plane": "core",
+      "security": "MapsApiKey",
+      "server_operation_id": "public_tile_v1_tiles__source___z___x___y__get",
+      "tags": [
+        "Maps"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "listClientTokens",
+      "path": "/v1/tracking/client-tokens",
+      "plane": "read",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_list_client_tokens",
+      "tags": [
+        "Client Tokens"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "mintClientToken",
+      "path": "/v1/tracking/client-tokens",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_mint_client_token",
+      "tags": [
+        "Client Tokens"
+      ],
+      "transport": null
+    },
+    {
+      "method": "DELETE",
+      "operation_id": "revokeClientToken",
+      "path": "/v1/tracking/client-tokens/{token_id}",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_revoke_client_token",
+      "tags": [
+        "Client Tokens"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "sendEvent",
+      "path": "/v1/tracking/events",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_send_event_by_subject",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "sendFleetBatch",
+      "path": "/v1/tracking/locations/batch",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_send_locations_fleet_batch",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "listSessions",
+      "path": "/v1/tracking/sessions",
+      "plane": "read",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_list_sessions",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "createSession",
+      "path": "/v1/tracking/sessions",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_create_session",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "getSession",
+      "path": "/v1/tracking/sessions/{session_id}",
+      "plane": "read",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_get_session",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "endSession",
+      "path": "/v1/tracking/sessions/{session_id}/end",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_end_session",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "getHistory",
+      "path": "/v1/tracking/sessions/{session_id}/history",
+      "plane": "read",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_get_history",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "issueIngestToken",
+      "path": "/v1/tracking/sessions/{session_id}/ingest-token",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_issue_ingest_token",
+      "tags": [
+        "Client Tokens"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "sendLocation",
+      "path": "/v1/tracking/sessions/{session_id}/locations",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_send_location",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "sendLocationBatch",
+      "path": "/v1/tracking/sessions/{session_id}/locations/batch",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_send_locations_batch",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "getState",
+      "path": "/v1/tracking/sessions/{session_id}/state",
+      "plane": "read",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_get_state",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "streamSession",
+      "path": "/v1/tracking/sessions/{session_id}/stream",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_stream_session",
+      "tags": [
+        "Tracking Realtime"
+      ],
+      "transport": "sse"
+    },
+    {
+      "method": "GET",
+      "operation_id": "listSubscriptions",
+      "path": "/v1/tracking/subscriptions",
+      "plane": "read",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_list_subscriptions",
+      "tags": [
+        "Subscriptions"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "createSubscription",
+      "path": "/v1/tracking/subscriptions",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_create_subscription",
+      "tags": [
+        "Subscriptions"
+      ],
+      "transport": null
+    },
+    {
+      "method": "DELETE",
+      "operation_id": "deleteSubscription",
+      "path": "/v1/tracking/subscriptions/{subscription_id}",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_delete_subscription",
+      "tags": [
+        "Subscriptions"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "validateAddress",
+      "path": "/v1/validate-address",
+      "plane": "core",
+      "security": "MapsApiKey",
+      "server_operation_id": "public_validate_address_v1_validate_address_post",
+      "tags": [
+        "Address Validation"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "listWebhooks",
+      "path": "/v1/webhooks",
+      "plane": "read",
+      "security": "TrackingBearer",
+      "server_operation_id": "webhooks_list",
+      "tags": [
+        "Webhooks"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "createWebhook",
+      "path": "/v1/webhooks",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "webhooks_create",
+      "tags": [
+        "Webhooks"
+      ],
+      "transport": null
+    },
+    {
+      "method": "DELETE",
+      "operation_id": "deleteWebhook",
+      "path": "/v1/webhooks/{endpoint_id}",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "webhooks_disable",
+      "tags": [
+        "Webhooks"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "getWebhook",
+      "path": "/v1/webhooks/{endpoint_id}",
+      "plane": "read",
+      "security": "TrackingBearer",
+      "server_operation_id": "webhooks_get",
+      "tags": [
+        "Webhooks"
+      ],
+      "transport": null
+    },
+    {
+      "method": "PATCH",
+      "operation_id": "updateWebhook",
+      "path": "/v1/webhooks/{endpoint_id}",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "webhooks_update",
+      "tags": [
+        "Webhooks"
+      ],
+      "transport": null
+    },
+    {
+      "method": "GET",
+      "operation_id": "listWebhookDeliveries",
+      "path": "/v1/webhooks/{endpoint_id}/deliveries",
+      "plane": "read",
+      "security": "TrackingBearer",
+      "server_operation_id": "webhooks_list_deliveries",
+      "tags": [
+        "Webhooks"
+      ],
+      "transport": null
+    },
+    {
+      "method": "POST",
+      "operation_id": "retryWebhookDelivery",
+      "path": "/v1/webhooks/{endpoint_id}/deliveries/{delivery_id}/retry",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "webhooks_retry_delivery",
+      "tags": [
+        "Webhooks"
+      ],
+      "transport": null
+    }
+  ],
+  "servers": {
+    "core": "https://api.bardiyamap.com",
+    "read": "https://read-api.bardiyamap.com"
+  }
+}

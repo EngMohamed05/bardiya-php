@@ -1,0 +1,29 @@
+Bardiya Map SDK
+
+Copyright 2026 Bardiya Map
+
+This NOTICE applies to the SDK packages under sdk/ (the TypeScript package
+`@bardiyamap/sdk`, the Python package `bardiyamap-sdk`, the Dart package
+`bardiyamap_sdk`, the Flutter package `bardiyamap_flutter`, and any generated
+client published from sdk/). Those packages are licensed under the Apache
+License, Version 2.0, reproduced in sdk/LICENSE.
+
+Scope: the Apache-2.0 grant covers sdk/ only. It does not apply to the Bardiya
+Map service, server, database, deployment configuration, dataset, or any other
+part of this repository, which remain proprietary and are not made public by
+this notice.
+
+Third-party components keep their own licenses. See THIRD_PARTY_NOTICES.md and
+sdk/contract/DECISIONS.md. In particular:
+
+- MapLibre GL JS is BSD-3-Clause.
+- MapLibre React Native is MIT.
+- flutter-maplibre-gl (`maplibre_gl`) is BSD-3-Clause.
+- `sse_parser` is MIT.
+- Dart `crypto`, `http` and `collection` are BSD-3-Clause.
+- httpx, httpx-sse and Pydantic are MIT/BSD-3-Clause as published upstream.
+- openapi-typescript, OpenAPI Generator, datamodel-code-generator and
+  oapi-codegen are used at build time and are not redistributed.
+
+Map data attribution requirements (OpenStreetMap ODbL, Overture, CARTO basemaps)
+apply to rendered maps and are documented in THIRD_PARTY_NOTICES.md.

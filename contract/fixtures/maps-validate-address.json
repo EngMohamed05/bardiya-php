@@ -1,0 +1,37 @@
+{
+  "name": "maps.validate_address",
+  "operation": "validateAddress",
+  "request": {
+    "method": "POST",
+    "path": "/v1/validate-address",
+    "body": {
+      "raw_address": "12 Talaat Harb, Cairo"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-bardiya-request-id": "req_fixture_validate_0001"
+    },
+    "body": {
+      "validated": true,
+      "reason": null,
+      "confidence_score": 0.88,
+      "components": {
+        "street": "Talaat Harb",
+        "landmark": "Cafe Misr",
+        "city": "Cairo",
+        "district": "Downtown",
+        "governorate": "Cairo"
+      },
+      "validation": {
+        "proximity_m": 12
+      },
+      "geojson": {
+        "type": "Point",
+        "coordinates": [31.2362, 30.0451]
+      }
+    }
+  }
+}

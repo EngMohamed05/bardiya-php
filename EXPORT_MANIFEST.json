@@ -1,0 +1,568 @@
+{
+  "contract_version": "1.1.0",
+  "files": [
+    {
+      "bytes": 1150,
+      "path": "contract/fixtures/maps-autocomplete.json",
+      "sha256": "78e0db27c6cf2b1606a97d73ba30170e0e2b2ebbd23d6632f90dd9fbb34d7f0c"
+    },
+    {
+      "bytes": 1286,
+      "path": "contract/fixtures/maps-coordinate-precision.json",
+      "sha256": "039a380c5ad6802b1d764c3e466d67a25fceed6508a116d5edf5af7df1102142"
+    },
+    {
+      "bytes": 1121,
+      "path": "contract/fixtures/maps-directions.json",
+      "sha256": "7a361be22a0c9c81f48c3635144b45b15c7ef0a5929fbb2daf8eae339e4fd275"
+    },
+    {
+      "bytes": 935,
+      "path": "contract/fixtures/maps-distance-matrix.json",
+      "sha256": "988025d8be2b0653906d17e084063d75ee346c2485a87c530f5ad7d156b06e89"
+    },
+    {
+      "bytes": 807,
+      "path": "contract/fixtures/maps-error-rate-limited.json",
+      "sha256": "214523aebcd12b9658d0e35e77195da5480c0fd8b57a63d7cc3c993f33ad2108"
+    },
+    {
+      "bytes": 1002,
+      "path": "contract/fixtures/maps-forward-geocode.json",
+      "sha256": "f714e9babcfe11f818bb5e5a141af695698367907fccae91c275388ce7780524"
+    },
+    {
+      "bytes": 1253,
+      "path": "contract/fixtures/maps-place-details.json",
+      "sha256": "ed1d09028f13d9de1897dbdd7e4c93752c2576be10067e37d2a281c446f46d20"
+    },
+    {
+      "bytes": 1309,
+      "path": "contract/fixtures/maps-reverse-geocode.json",
+      "sha256": "581876a8644ad42d2b0f5960243ce283fd68bc5167425945f5ef75e9a86aeb53"
+    },
+    {
+      "bytes": 1381,
+      "path": "contract/fixtures/maps-search-places.json",
+      "sha256": "c28cb010560f60ded954fe0071e05497f47c56ad7d1538de29f8ebb852e5ba52"
+    },
+    {
+      "bytes": 814,
+      "path": "contract/fixtures/maps-validate-address.json",
+      "sha256": "db39b6e1d4d1f03f3ff75438beec7617094844ed58b0e2ac941c845a630b07fb"
+    },
+    {
+      "bytes": 1960,
+      "path": "contract/fixtures/tracking-history-populated.json",
+      "sha256": "56258d3e02e790b1fc8059af860dd64cf9625cb5472da5ed06f80477f2208ad1"
+    },
+    {
+      "bytes": 12486,
+      "path": "contract/baseline/operations.json",
+      "sha256": "cde0b9b96ad21b1563dedb5a016dccde4eca268061fe333477fc554d699e2e75"
+    },
+    {
+      "bytes": 1663,
+      "path": "CHANGELOG.md",
+      "sha256": "ab289c96556bb0bf4cd4b30d027f569b62ac56518a14bf498175575526ee57b6"
+    },
+    {
+      "bytes": 1398,
+      "path": "composer.json",
+      "sha256": "ec81b26171da14dc99406bd43c328649fec8d7c35f1bc3a40cb74a20f0a35630"
+    },
+    {
+      "bytes": 24495,
+      "path": "lib/Api/AddressValidationApi.php",
+      "sha256": "9eb0ae20b9ba5bbec63e3f7dba3e67a26af068e89fda0c91e56eb5c8e5018dbc"
+    },
+    {
+      "bytes": 68488,
+      "path": "lib/Api/ClientTokensApi.php",
+      "sha256": "8896616a0398a2823ecc1c2063188c34b161b4536578d927526606143d74d5ca"
+    },
+    {
+      "bytes": 25507,
+      "path": "lib/Api/DirectionsApi.php",
+      "sha256": "e46c4b7b5004e125c101d39c3b9175e8af2782e72759c201e7d2cfe74462b470"
+    },
+    {
+      "bytes": 24353,
+      "path": "lib/Api/DistanceMatrixApi.php",
+      "sha256": "ccbb906b9740da64cae0b9d485b974df266f94179a788de45e6187ed297ae8ac"
+    },
+    {
+      "bytes": 50308,
+      "path": "lib/Api/GeocodingApi.php",
+      "sha256": "69e592a158080173abd149d008a828783949d029ae52ae4060b121f5f60dbfd9"
+    },
+    {
+      "bytes": 36218,
+      "path": "lib/Api/HealthApi.php",
+      "sha256": "b955ab1f55f9af0bc32d444b98350ab53eeee695cbf630ed07d31e9a2f319d9c"
+    },
+    {
+      "bytes": 40512,
+      "path": "lib/Api/MapsApi.php",
+      "sha256": "a20e58e75cb7820b70a5a0fcd744316890178ae1e38abc52c30087eb2a9dba1e"
+    },
+    {
+      "bytes": 70096,
+      "path": "lib/Api/PlacesApi.php",
+      "sha256": "35640429f556dcc84dfaed16b5b74d940147e0a3d965423cfaa143f31f78cf40"
+    },
+    {
+      "bytes": 54089,
+      "path": "lib/Api/SubscriptionsApi.php",
+      "sha256": "7caebccf043f7c4c2d265bbcb5c3f331bfc6b9dc62a19de2d79c849f7e5cc4a4"
+    },
+    {
+      "bytes": 208113,
+      "path": "lib/Api/TrackingApi.php",
+      "sha256": "dd715a896978d518d1ff3afd258d930884d0271e961d8210f73db50703e12d01"
+    },
+    {
+      "bytes": 120335,
+      "path": "lib/Api/WebhooksApi.php",
+      "sha256": "d10520ba3f716509bcd9644f58830de4678a88e8a4df64e6f3704ce63962c474"
+    },
+    {
+      "bytes": 3836,
+      "path": "lib/ApiException.php",
+      "sha256": "0dcb18012a0f3c38b69f59b00a199ac0a4df3df178b2a6fa246ad1afe039992a"
+    },
+    {
+      "bytes": 9311,
+      "path": "lib/BardiyaClient.php",
+      "sha256": "e37ab365838b423a8297c6c1746f639cf1ba224f076c26ac63e7295e9011589c"
+    },
+    {
+      "bytes": 8098,
+      "path": "lib/BardiyaException.php",
+      "sha256": "d0c15a8089a5e4ab3b4ef16bd8ddf742df4e0ad2f762afff5c9ea5ff6d22951c"
+    },
+    {
+      "bytes": 10804,
+      "path": "lib/BardiyaTransport.php",
+      "sha256": "126c9c6d7e8bed32312b7f5d7ecb6d26a56c238203aed1dc65568dc089092601"
+    },
+    {
+      "bytes": 15405,
+      "path": "lib/Configuration.php",
+      "sha256": "a7d36994322300b9edf285cf2522c3eda658f21c3b9345c8e9b6145337307363"
+    },
+    {
+      "bytes": 7653,
+      "path": "lib/FormDataProcessor.php",
+      "sha256": "4288889caa98c9f0c93a0c2d9c32cfd3ea5dce20569201aa4bba9f8aaab9e01d"
+    },
+    {
+      "bytes": 9608,
+      "path": "lib/HeaderSelector.php",
+      "sha256": "ec53b334e486d1a1095d881173806256b28e56d96fa2037c04b429986b8c02f1"
+    },
+    {
+      "bytes": 1712,
+      "path": "lib/IngestClient.php",
+      "sha256": "cba963b4cc312137db836089bd3dc115c401e8d646285fc717b6832fdf3cb12f"
+    },
+    {
+      "bytes": 15585,
+      "path": "lib/Model/AddressComponents.php",
+      "sha256": "ec5daa0b37c9d977d6b088bdc21b3ad26ac009fcd634d063a5e3013740bcc7ba"
+    },
+    {
+      "bytes": 11807,
+      "path": "lib/Model/AddressValidationPublicRequest.php",
+      "sha256": "43e0d6b4198b1e10492ae5f5c2819599e541e32142a73d1f7addd8e9984f9fa6"
+    },
+    {
+      "bytes": 16485,
+      "path": "lib/Model/AddressValidationResponse.php",
+      "sha256": "7a45ab801746e4fd908ca3755ee65c8f49feb261e4c3da31dea17fc229a1b0de"
+    },
+    {
+      "bytes": 11167,
+      "path": "lib/Model/AddressValidationResponseValidation.php",
+      "sha256": "a8d107515c8ee3ac96047f0fb944cb2cffd81641de6e360b98a2564397cf590b"
+    },
+    {
+      "bytes": 13330,
+      "path": "lib/Model/AdministrativeArea.php",
+      "sha256": "42d3cb42b2719f5147216c7e8b3d2dc652028a51d2dfcfe47c6d38059dbb8a6b"
+    },
+    {
+      "bytes": 13032,
+      "path": "lib/Model/AutocompleteResponse.php",
+      "sha256": "69008ba7df26b359195b9dde06aa54ee09717d4a43ed266788e720a4197b2d12"
+    },
+    {
+      "bytes": 17347,
+      "path": "lib/Model/AutocompleteSuggestion.php",
+      "sha256": "d7f8a5cb3b87be0528cd5ad7a7da5bd0989bede1fe2050c07c9a495f6c0fb19f"
+    },
+    {
+      "bytes": 10907,
+      "path": "lib/Model/BardiyaErrorEnvelope.php",
+      "sha256": "6eb5a65132f65ba512d5afc656d3396ec0a93307e162fba4202e1d6bb76eb2dd"
+    },
+    {
+      "bytes": 13647,
+      "path": "lib/Model/BardiyaErrorEnvelopeError.php",
+      "sha256": "678b8797e99c050535f05116a3913177edac0f1f290d67e92eac107fabb03f6e"
+    },
+    {
+      "bytes": 16848,
+      "path": "lib/Model/ClientToken.php",
+      "sha256": "0460b3e3a7eb67512f71ac84b99f4a50addf56001dffea2ec124b0ed53eae4d4"
+    },
+    {
+      "bytes": 11772,
+      "path": "lib/Model/ClientTokenList.php",
+      "sha256": "568f0e11aa5139e0d66c964e3d0cc63712631f59ebf961012c606ea9e01219b0"
+    },
+    {
+      "bytes": 18684,
+      "path": "lib/Model/ClientTokenMinted.php",
+      "sha256": "3b5d8bd0638a656bf31e6f6000ee28983345f396caf16f8d7c85f9fa49bc83cd"
+    },
+    {
+      "bytes": 13252,
+      "path": "lib/Model/Coordinate.php",
+      "sha256": "c491ff60d80d2125ccf50a2abee56d0f8d190d5676a6fe5f8730cc0ba5e24629"
+    },
+    {
+      "bytes": 21313,
+      "path": "lib/Model/DirectionsPublicRequest.php",
+      "sha256": "eb0dfd1f3aafc403dcc2922e88ea4288819ccdc833e823750e7ac02dc0442e45"
+    },
+    {
+      "bytes": 22682,
+      "path": "lib/Model/DirectionsResponse.php",
+      "sha256": "c3017164acc787fa2a28c7c5469f05f6551c2e10af54ef88156dac4c72192f67"
+    },
+    {
+      "bytes": 15085,
+      "path": "lib/Model/DistanceMatrixPublicRequest.php",
+      "sha256": "46b36964a6f52caec849c5ee196bc3e36a586c5d09740ed0aaa80f528ee2dacb"
+    },
+    {
+      "bytes": 15776,
+      "path": "lib/Model/DistanceMatrixResponse.php",
+      "sha256": "ae47433aa42290924070c5085d2c22f0158064ab53a573413d37eb7e532cea72"
+    },
+    {
+      "bytes": 14841,
+      "path": "lib/Model/GeocodeResponse.php",
+      "sha256": "2715277759d44e77885aea101050661bcba00e131eff0de02d202753b4e6e42f"
+    },
+    {
+      "bytes": 27197,
+      "path": "lib/Model/GeocodeResult.php",
+      "sha256": "177311fc9de9b2ef7ebea642600ba5c7410dbd90e720ca8b458b2a9110be13f3"
+    },
+    {
+      "bytes": 11880,
+      "path": "lib/Model/HealthLiveResponse.php",
+      "sha256": "52b5b5dde429278ec3bcfbade79e964fc222fe34ebd0a8b472e664f6b1ff79e7"
+    },
+    {
+      "bytes": 19664,
+      "path": "lib/Model/HealthReadyResponse.php",
+      "sha256": "d6be0f3b3dc9e296ccc680386fa7933149dc966395df3d68ef761594d6d3b456"
+    },
+    {
+      "bytes": 14396,
+      "path": "lib/Model/HistoryPage.php",
+      "sha256": "9f223ae4df80518a6babae8551e2f7679ede78abec8a0ffcc88075a86fe445a5"
+    },
+    {
+      "bytes": 26054,
+      "path": "lib/Model/HistoryPoint.php",
+      "sha256": "58d95ec4c2c398951b74feeb748060f0800f88f8e6b42d264f7a8685826421d4"
+    },
+    {
+      "bytes": 10788,
+      "path": "lib/Model/HTTPValidationError.php",
+      "sha256": "ef7fb2bd7512e38dffbf139172a21942c903588b9cf70761b61ceb0216a8afbf"
+    },
+    {
+      "bytes": 14029,
+      "path": "lib/Model/Landmark.php",
+      "sha256": "cdfff1aa9f3a3c0d1932df0f4965c89088a280a0a855b6e03243904124a9bbb9"
+    },
+    {
+      "bytes": 9945,
+      "path": "lib/Model/LocationInner.php",
+      "sha256": "23551cd420f3d411760d1e55c896666195aa6f5978d9f1192b9d518dd1c9c5e8"
+    },
+    {
+      "bytes": 13926,
+      "path": "lib/Model/MatrixCellError.php",
+      "sha256": "176d36bc37099e9ac16f58dabbec1d52eadbdaf67b41a693fecd9928d9888fec"
+    },
+    {
+      "bytes": 3333,
+      "path": "lib/Model/ModelInterface.php",
+      "sha256": "6ed0d63b9d2bce6dd07e1990be47aa44443879823a43f39494b63659cca7ffe7"
+    },
+    {
+      "bytes": 33755,
+      "path": "lib/Model/PlaceDetails.php",
+      "sha256": "d3a6a1d4a40ead6f529d9d67bc9f2e076c1f650a16959453dbe5684e02baa265"
+    },
+    {
+      "bytes": 13817,
+      "path": "lib/Model/PlaceSearchResponse.php",
+      "sha256": "981e0e4e9cfaa62d079c0b7c4de27ee88913f2e6a66f115d10b1f86cc0cb6056"
+    },
+    {
+      "bytes": 25536,
+      "path": "lib/Model/PlaceSummary.php",
+      "sha256": "5b7c8ead458b183f57b4a4709183255e7c3153785969af3bceb501590543e523"
+    },
+    {
+      "bytes": 13378,
+      "path": "lib/Model/PublicClientTokenMintRequest.php",
+      "sha256": "6e7cc6e3a9f348efb720da7d05b8b3dd16b98697fc9838d6845e3fda892195d7"
+    },
+    {
+      "bytes": 13332,
+      "path": "lib/Model/PublicCoordinate.php",
+      "sha256": "e32f40ad4073e75f0d041b8597fa95c66313809e9e784c27059360e4623dd646"
+    },
+    {
+      "bytes": 13543,
+      "path": "lib/Model/PublicIngestBySubjectCreate.php",
+      "sha256": "c7ab23f204475fd2fbfe837b1a1dfe576dca5c0841b88ebcdfcb4fd39027ad23"
+    },
+    {
+      "bytes": 15616,
+      "path": "lib/Model/PublicSessionCreate.php",
+      "sha256": "1aba6c5e6ac7f6e28e564354cb0f932c2fa5c29a69d42cb026339ec07137ba80"
+    },
+    {
+      "bytes": 13041,
+      "path": "lib/Model/PublicSessionListResponse.php",
+      "sha256": "6e71b913068006dacce9c31f72f8f788619fbd9947399bff15b0d1066690d41c"
+    },
+    {
+      "bytes": 21868,
+      "path": "lib/Model/PublicSessionResponse.php",
+      "sha256": "aed05cfa1bd30ab2366eacf9d6e747fbf4d72064a07b153931a9f28d0a1fcb2a"
+    },
+    {
+      "bytes": 22233,
+      "path": "lib/Model/PublicStateResponse.php",
+      "sha256": "c411083833cb4a6cb6fcba22b5b0667e68117ea8a6ce64f7a4b152b3d24fd38b"
+    },
+    {
+      "bytes": 13294,
+      "path": "lib/Model/PublicSubjectRef.php",
+      "sha256": "6b9a6933e97e7714823a123d5ad8bcf9fb00512c23b80e1dd0476bcc90f24ae9"
+    },
+    {
+      "bytes": 12487,
+      "path": "lib/Model/PublicSubscriptionCreate.php",
+      "sha256": "56ddc5890bb397bbafc40d6d0ea4d8c70470c3adaece28c6f33b3d3033fc969e"
+    },
+    {
+      "bytes": 15776,
+      "path": "lib/Model/ReverseGeocodeComponents.php",
+      "sha256": "f23ec4d103bf4b5b1bb71d6b24d5e30178ca2ed060c99138054aa38945119e76"
+    },
+    {
+      "bytes": 21100,
+      "path": "lib/Model/ReverseGeocodeResponse.php",
+      "sha256": "51e7b3e7a74b253331b8bf324dc79855e979cda6d485c9644bcda871ca9f230c"
+    },
+    {
+      "bytes": 16506,
+      "path": "lib/Model/Route.php",
+      "sha256": "56c0105ae6dc9a6ab62c6e19e157d5b606d59b98ba7cba7683d39a846add5cd1"
+    },
+    {
+      "bytes": 12974,
+      "path": "lib/Model/StreetMatch.php",
+      "sha256": "e1b248e46d35901998c499855ebfefaa15c6d7e13511cc955de73dc928805bdf"
+    },
+    {
+      "bytes": 14755,
+      "path": "lib/Model/Subscription.php",
+      "sha256": "d20006f03039f12fd0f981b1a1683908fbdb0064268116a7599d8216d881f0f2"
+    },
+    {
+      "bytes": 11779,
+      "path": "lib/Model/SubscriptionList.php",
+      "sha256": "d12422be0ca670e00d732845857649c31dbea91582e16dfcf6fc4a0d1e46acd5"
+    },
+    {
+      "bytes": 20482,
+      "path": "lib/Model/TrackingBatchEventResult.php",
+      "sha256": "1db6c11c472f6726af0041fb398bd7a8db3ec4982ea4c90e559be0c10edb65cd"
+    },
+    {
+      "bytes": 11544,
+      "path": "lib/Model/TrackingBatchIngestRequest.php",
+      "sha256": "21a87d01087603afe579b77983493526fde28f635dcfb8f439637062e0773ac9"
+    },
+    {
+      "bytes": 15494,
+      "path": "lib/Model/TrackingBatchIngestResponse.php",
+      "sha256": "dc9e8adcf9e848f2afb9e2cbe49e956d1b3ce5ea5fa581f1be0cdef5b3d830a9"
+    },
+    {
+      "bytes": 11163,
+      "path": "lib/Model/TrackingCredentialResponse.php",
+      "sha256": "da9ba8c4571759c3fd0f21bb94c344b024bbbe858e2ddadc2a99dd6720cd7374"
+    },
+    {
+      "bytes": 25773,
+      "path": "lib/Model/TrackingFleetBatchEvent.php",
+      "sha256": "e1074b66a56510ec5a2be7434343955909303603cfac945df925b652a103fbcb"
+    },
+    {
+      "bytes": 21481,
+      "path": "lib/Model/TrackingFleetBatchEventResult.php",
+      "sha256": "70e46f135df008495fae391c206132cfcf15ff6cdbc686778782a15284fd295b"
+    },
+    {
+      "bytes": 11477,
+      "path": "lib/Model/TrackingFleetBatchIngestRequest.php",
+      "sha256": "26d5c0fe38a4b34894f21c6100c61f5aebda735e4ab2e7e70f3f7585b0873025"
+    },
+    {
+      "bytes": 15513,
+      "path": "lib/Model/TrackingFleetBatchIngestResponse.php",
+      "sha256": "b42ee3e7e639e67a9c77df948002ab76da3d8e8a41beacc15aa1683af55d2e5f"
+    },
+    {
+      "bytes": 25965,
+      "path": "lib/Model/TrackingIngestEventCreate.php",
+      "sha256": "bde0697d885bb0e4022ba75aa07c9e1abbaf6eaaf3c381240c283d1fb37b84a8"
+    },
+    {
+      "bytes": 17343,
+      "path": "lib/Model/TrackingIngestResponse.php",
+      "sha256": "ad1a6378c646f8ebc72ec698bfd73e39c9f5dda16ce492d2931e2de233d63d89"
+    },
+    {
+      "bytes": 14294,
+      "path": "lib/Model/ValidationError.php",
+      "sha256": "865bfe3fe3d6af3be2e8915b1f5d39e6c4366fe74e64feb7f0dc10ef4e04fe8a"
+    },
+    {
+      "bytes": 13374,
+      "path": "lib/Model/Waypoint.php",
+      "sha256": "7c84b45195f745a68733194cc66a972bb5624a2365ff44c65027cb3bf83e2d99"
+    },
+    {
+      "bytes": 13504,
+      "path": "lib/Model/WebhookCreate.php",
+      "sha256": "87e48e4d1dfeb043a6717b1adc90679f5954f3f1393e2eeabfab6d9de22ee5e7"
+    },
+    {
+      "bytes": 13055,
+      "path": "lib/Model/WebhookDeliveryListResponse.php",
+      "sha256": "01cca21304f88b1defdad34e356ba7cdb1000cdd23569aed8f1605e96b8b9047"
+    },
+    {
+      "bytes": 23959,
+      "path": "lib/Model/WebhookDeliveryResponse.php",
+      "sha256": "6a5d13292f3c9d0937400a14f67b17b137b566b2db5df682fefe7733dea3a9a6"
+    },
+    {
+      "bytes": 12999,
+      "path": "lib/Model/WebhookListResponse.php",
+      "sha256": "585a27d3a1d34d4be66a25ffbd54aec379a8f4524d23db881da363ee68d932af"
+    },
+    {
+      "bytes": 17847,
+      "path": "lib/Model/WebhookResponse.php",
+      "sha256": "b8795836796caeb8adaee25ef5b9faa4dab06b44b2c79c9bd109b079b6492345"
+    },
+    {
+      "bytes": 15283,
+      "path": "lib/Model/WebhookUpdate.php",
+      "sha256": "aa1f03e8c04f579432d504f1f50839bc7287163104b729b875e6027a4b87b897"
+    },
+    {
+      "bytes": 22690,
+      "path": "lib/ObjectSerializer.php",
+      "sha256": "cd2f178ca4a370ea033c572bf3521c8cdd9b99307213a1751f69184f2a905fad"
+    },
+    {
+      "bytes": 674,
+      "path": "lib/SseFrame.php",
+      "sha256": "e7a83f638d29be738294940b88f80d91dafa4bcb96489f0e81cac5c71fae34eb"
+    },
+    {
+      "bytes": 4804,
+      "path": "lib/TrackingStream.php",
+      "sha256": "43861cbe692b14d5ab1d7dbe2521a1099083587eddacf8743e9864bc8d3c9891"
+    },
+    {
+      "bytes": 1699,
+      "path": "lib/WebhookSignature.php",
+      "sha256": "94c141a939cf5dcdb5960e4339dc4f41458254b9a21095f483f758ad8af85845"
+    },
+    {
+      "bytes": 11560,
+      "path": "LICENSE",
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    {
+      "bytes": 1360,
+      "path": "NOTICE",
+      "sha256": "6187418d04354977c99cd63eb1c495a00d8ac0af456c283d18dcc7aa8987399d"
+    },
+    {
+      "bytes": 744,
+      "path": "phpunit.xml.dist",
+      "sha256": "b5b9b36ef56b93244306d6eea6701b40d2850d9b240695899ff357b5e20a6e93"
+    },
+    {
+      "bytes": 4420,
+      "path": "README.md",
+      "sha256": "1a4c996a07ec9796ea633e905994962fed022ec0c5594f1ea9391e3da51bc8d8"
+    },
+    {
+      "bytes": 13215,
+      "path": "tests/ClientBehaviorTest.php",
+      "sha256": "1e2e8ee1f780c5d78bc1b040cca540895f40183a541d7135a9f248adfa6e9f2c"
+    },
+    {
+      "bytes": 900,
+      "path": "tests/ContractCorpus.php",
+      "sha256": "8cc440dcd2bc98b9c169b75da2447622389613e318e5e7b1903ae18b4cd3b75f"
+    },
+    {
+      "bytes": 4183,
+      "path": "tests/ContractCoverageTest.php",
+      "sha256": "cdbf6b59029c8501ae9b9d213821ca01fbad3aaa0ed7c37a74677c0a041ff22f"
+    },
+    {
+      "bytes": 3532,
+      "path": "tests/FixtureTest.php",
+      "sha256": "9acb689e3ae5a523e544ef7be959758a53c5173d5e86cade06d6a21c759b71b9"
+    },
+    {
+      "bytes": 10328,
+      "path": "tests/LiveConformanceTest.php",
+      "sha256": "f4da603c3f0827b5c5549ddb8b159972dd86936857a8b35c640a5178331d6cef"
+    },
+    {
+      "bytes": 3825,
+      "path": "tests/TrackingEventRecordedAtTest.php",
+      "sha256": "15d690856ae942fc3825530a7b3c64450f154440f5ace2cc3fed1c055761bd5e"
+    },
+    {
+      "bytes": 3428,
+      "path": "tests/WebhookSignatureTest.php",
+      "sha256": "3c8113ed9c0d63e245188b705689e17436ca19902aff68e81ace732772b1ead9"
+    }
+  ],
+  "module_path": null,
+  "package": "php",
+  "sdk_version": "0.1.0"
+}

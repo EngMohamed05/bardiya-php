@@ -1,0 +1,59 @@
+{
+  "name": "maps.search_places",
+  "operation": "searchPlaces",
+  "request": {
+    "method": "GET",
+    "path": "/v1/places/search",
+    "query": {
+      "q": "coffee",
+      "latitude": 30.0444,
+      "longitude": 31.2357,
+      "limit": 2,
+      "language": "en"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-bardiya-request-id": "req_fixture_search_0001"
+    },
+    "body": {
+      "query": "coffee",
+      "count": 2,
+      "language": "en",
+      "results": [
+        {
+          "id": "overture:eg:place:1001",
+          "name": "Cafe Misr",
+          "category": "cafe",
+          "category_ar": "مقهى",
+          "kind": "place",
+          "latitude": 30.0451,
+          "longitude": 31.2362,
+          "distance_m": 118,
+          "confidence": 0.91,
+          "coordinate": {
+            "longitude": 31.2362,
+            "latitude": 30.0451
+          }
+        },
+        {
+          "id": "overture:eg:place:1002",
+          "name": "Cafe Grec",
+          "category": "cafe",
+          "category_ar": "مقهى",
+          "kind": "place",
+          "latitude": 30.0438,
+          "longitude": 31.2349,
+          "distance_m": 214,
+          "confidence": 0.84,
+          "coordinate": {
+            "longitude": 31.2349,
+            "latitude": 30.0438
+          }
+        }
+      ]
+    }
+  }
+}

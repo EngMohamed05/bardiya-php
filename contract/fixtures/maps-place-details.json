@@ -1,0 +1,48 @@
+{
+  "name": "maps.place_details",
+  "operation": "getPlace",
+  "request": {
+    "method": "GET",
+    "path": "/v1/places/{place_id}",
+    "path_params": {
+      "place_id": "overture:eg:place:1001"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-bardiya-request-id": "req_fixture_place_0001"
+    },
+    "body": {
+      "id": "overture:eg:place:1001",
+      "name": "Cafe Misr",
+      "original_name": "Cafe Misr",
+      "category": "cafe",
+      "category_ar": "مقهى",
+      "category_hierarchy": ["food_and_drink", "cafe"],
+      "primary_category": "cafe",
+      "confidence": 0.91,
+      "coordinate": {
+        "longitude": 31.2362,
+        "latitude": 30.0451
+      },
+      "formatted_address": "12 Talaat Harb, Cairo",
+      "address_components": {
+        "street": "Talaat Harb",
+        "city": "Cairo",
+        "district": "Downtown"
+      },
+      "phones": ["+20 2 1234 5678"],
+      "emails": [],
+      "websites": ["https://example.invalid/cafe-misr"],
+      "socials": [],
+      "brand": null,
+      "brand_wikidata": null,
+      "operating_status": "open",
+      "opening_hours": null,
+      "source": "overture-maps",
+      "engine": "place-details-v1"
+    }
+  }
+}
