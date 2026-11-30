@@ -13,19 +13,17 @@ history, Realtime (SSE) and webhooks.
 - Retries only safe-to-repeat operations; a write is never replayed.
 - Webhook signature verification.
 
-**Status: prepared, not published.** Not on Packagist.
+**Status: published.** Packagist serves `bardiyamap/sdk` version `0.1.0` from
+<https://github.com/EngMohamed05/bardiya-php>, tagged `v0.1.0`.
 
 ## Install
 
 ```bash
-composer require bardiyamap/sdk
+composer require bardiyamap/sdk:^0.1.0
 ```
 
-Until publication, add the repository path:
-
-```json
-{ "repositories": [{ "type": "path", "url": "sdk/php" }] }
-```
+No VCS or path repository is needed: Composer resolves the package and its
+Guzzle/PSR-7 dependencies from Packagist.
 
 ## Quickstart
 
