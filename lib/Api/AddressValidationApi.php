@@ -136,7 +136,7 @@ class AddressValidationApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \BardiyaMap\Sdk\Model\AddressValidationResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\HTTPValidationError|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
+     * @return \BardiyaMap\Sdk\Model\AddressValidationResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\HTTPValidationError|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
      */
     public function validateAddress($addressValidationPublicRequest, $idempotencyKey = null, string $contentType = self::contentTypes['validateAddress'][0])
     {
@@ -155,7 +155,7 @@ class AddressValidationApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \BardiyaMap\Sdk\Model\AddressValidationResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\HTTPValidationError|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \BardiyaMap\Sdk\Model\AddressValidationResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\HTTPValidationError|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
      */
     public function validateAddressWithHttpInfo($addressValidationPublicRequest, $idempotencyKey = null, string $contentType = self::contentTypes['validateAddress'][0])
     {
@@ -199,6 +199,12 @@ class AddressValidationApi
                         $response,
                     );
                 case 401:
+                    return $this->handleResponseWithDataType(
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $request,
+                        $response,
+                    );
+                case 402:
                     return $this->handleResponseWithDataType(
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
                         $request,
@@ -275,6 +281,14 @@ class AddressValidationApi
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',

@@ -141,7 +141,7 @@ class SubscriptionsApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \BardiyaMap\Sdk\Model\Subscription|\BardiyaMap\Sdk\Model\Subscription|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
+     * @return \BardiyaMap\Sdk\Model\Subscription|\BardiyaMap\Sdk\Model\Subscription|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
      */
     public function createSubscription($publicSubscriptionCreate, string $contentType = self::contentTypes['createSubscription'][0])
     {
@@ -159,7 +159,7 @@ class SubscriptionsApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \BardiyaMap\Sdk\Model\Subscription|\BardiyaMap\Sdk\Model\Subscription|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \BardiyaMap\Sdk\Model\Subscription|\BardiyaMap\Sdk\Model\Subscription|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
      */
     public function createSubscriptionWithHttpInfo($publicSubscriptionCreate, string $contentType = self::contentTypes['createSubscription'][0])
     {
@@ -209,6 +209,12 @@ class SubscriptionsApi
                         $response,
                     );
                 case 401:
+                    return $this->handleResponseWithDataType(
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $request,
+                        $response,
+                    );
+                case 402:
                     return $this->handleResponseWithDataType(
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
                         $request,
@@ -299,6 +305,14 @@ class SubscriptionsApi
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
@@ -621,6 +635,14 @@ class SubscriptionsApi
                     );
                     $e->setResponseObject($data);
                     throw $e;
+                case 402:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
                 case 403:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
@@ -846,7 +868,7 @@ class SubscriptionsApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \BardiyaMap\Sdk\Model\SubscriptionList|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
+     * @return \BardiyaMap\Sdk\Model\SubscriptionList|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
      */
     public function listSubscriptions($limit = 50, string $contentType = self::contentTypes['listSubscriptions'][0])
     {
@@ -864,7 +886,7 @@ class SubscriptionsApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \BardiyaMap\Sdk\Model\SubscriptionList|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \BardiyaMap\Sdk\Model\SubscriptionList|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
      */
     public function listSubscriptionsWithHttpInfo($limit = 50, string $contentType = self::contentTypes['listSubscriptions'][0])
     {
@@ -908,6 +930,12 @@ class SubscriptionsApi
                         $response,
                     );
                 case 401:
+                    return $this->handleResponseWithDataType(
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $request,
+                        $response,
+                    );
+                case 402:
                     return $this->handleResponseWithDataType(
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
                         $request,
@@ -990,6 +1018,14 @@ class SubscriptionsApi
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',

@@ -144,7 +144,7 @@ class ClientTokensApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \BardiyaMap\Sdk\Model\TrackingCredentialResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
+     * @return \BardiyaMap\Sdk\Model\TrackingCredentialResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
      */
     public function issueIngestToken($sessionId, string $contentType = self::contentTypes['issueIngestToken'][0])
     {
@@ -162,7 +162,7 @@ class ClientTokensApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \BardiyaMap\Sdk\Model\TrackingCredentialResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \BardiyaMap\Sdk\Model\TrackingCredentialResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
      */
     public function issueIngestTokenWithHttpInfo($sessionId, string $contentType = self::contentTypes['issueIngestToken'][0])
     {
@@ -200,6 +200,12 @@ class ClientTokensApi
                         $response,
                     );
                 case 401:
+                    return $this->handleResponseWithDataType(
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $request,
+                        $response,
+                    );
+                case 402:
                     return $this->handleResponseWithDataType(
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
                         $request,
@@ -268,6 +274,14 @@ class ClientTokensApi
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
@@ -513,7 +527,7 @@ class ClientTokensApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \BardiyaMap\Sdk\Model\ClientTokenList|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
+     * @return \BardiyaMap\Sdk\Model\ClientTokenList|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
      */
     public function listClientTokens($limit = 50, string $contentType = self::contentTypes['listClientTokens'][0])
     {
@@ -531,7 +545,7 @@ class ClientTokensApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \BardiyaMap\Sdk\Model\ClientTokenList|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \BardiyaMap\Sdk\Model\ClientTokenList|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
      */
     public function listClientTokensWithHttpInfo($limit = 50, string $contentType = self::contentTypes['listClientTokens'][0])
     {
@@ -575,6 +589,12 @@ class ClientTokensApi
                         $response,
                     );
                 case 401:
+                    return $this->handleResponseWithDataType(
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $request,
+                        $response,
+                    );
+                case 402:
                     return $this->handleResponseWithDataType(
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
                         $request,
@@ -657,6 +677,14 @@ class ClientTokensApi
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
@@ -911,7 +939,7 @@ class ClientTokensApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \BardiyaMap\Sdk\Model\ClientTokenMinted|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
+     * @return \BardiyaMap\Sdk\Model\ClientTokenMinted|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
      */
     public function mintClientToken($publicClientTokenMintRequest, string $contentType = self::contentTypes['mintClientToken'][0])
     {
@@ -929,7 +957,7 @@ class ClientTokensApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \BardiyaMap\Sdk\Model\ClientTokenMinted|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \BardiyaMap\Sdk\Model\ClientTokenMinted|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
      */
     public function mintClientTokenWithHttpInfo($publicClientTokenMintRequest, string $contentType = self::contentTypes['mintClientToken'][0])
     {
@@ -973,6 +1001,12 @@ class ClientTokensApi
                         $response,
                     );
                 case 401:
+                    return $this->handleResponseWithDataType(
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $request,
+                        $response,
+                    );
+                case 402:
                     return $this->handleResponseWithDataType(
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
                         $request,
@@ -1055,6 +1089,14 @@ class ClientTokensApi
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
@@ -1362,6 +1404,14 @@ class ClientTokensApi
         } catch (ApiException $e) {
             switch ($e->getCode()) {
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',

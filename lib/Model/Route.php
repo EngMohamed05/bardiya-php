@@ -60,7 +60,7 @@ class Route implements ModelInterface, ArrayAccess, \JsonSerializable
     protected static $openAPITypes = [
         'distance' => 'float',
         'duration' => 'float',
-        'geometry' => 'array<string,mixed>',
+        'geometry' => 'mixed',
         'legs' => 'array<string,mixed>[]',
         'weight' => 'float',
         'weightName' => 'string'
@@ -396,7 +396,7 @@ class Route implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Gets geometry
      *
-     * @return array<string,mixed>|null
+     * @return mixed|null
      */
     public function getGeometry()
     {
@@ -406,7 +406,7 @@ class Route implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets geometry
      *
-     * @param array<string,mixed>|null $geometry GeoJSON LineString.
+     * @param mixed|null $geometry Route geometry: GeoJSON LineString object when geometries=geojson, encoded polyline string when geometries=polyline or polyline6, or null.
      *
      * @return self
      */

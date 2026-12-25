@@ -41,6 +41,7 @@ final class BardiyaClient
     public const DEFAULT_READ_BASE_URL = 'https://read-api.bardiyamap.com';
 
     private ClientInterface $http;
+    private ClientInterface $streamHttp;
     private Configuration $mapsConfig;
     private Configuration $trackingConfig;
     private string $baseUrl;
@@ -84,9 +85,16 @@ final class BardiyaClient
         $retryBaseDelayMs = max(0, (int) ($options['retryBaseDelayMs'] ?? 250));
         $maxRetryAfterMs = max(0, (int) ($options['maxRetryAfterMs'] ?? 30_000));
         $retryPostComputations = (bool) ($options['retryPostComputations'] ?? false);
-        $userAgent = $options['userAgent'] ?? 'bardiya-map-php/0.1.0';
+        $userAgent = $options['userAgent'] ?? 'bardiya-map-php/0.2.0';
 
         $stack = $options['handler'] ?? HandlerStack::create();
+        // Build a dedicated streaming HTTP stack BEFORE attaching retry or
+        // read-plane middlewares: live SSE streams stay on the core base URL,
+        // must never be replayed automatically, and must not inherit the 15s
+        // request timeout.
+        $streamStack = clone $stack;
+        $streamStack->unshift(BardiyaTransport::errorMapper());
+
         // Bottom-up: the handler, then retries, then the read-plane rewrite, then
         // error mapping outermost so retries still see raw responses.
         $stack->push(BardiyaTransport::retry($maxRetries, $retryBaseDelayMs, $maxRetryAfterMs, $retryPostComputations));
@@ -99,6 +107,12 @@ final class BardiyaClient
             'handler' => $stack,
             'http_errors' => false,
             'timeout' => $timeout,
+            'connect_timeout' => min(10.0, $timeout),
+        ]);
+        $this->streamHttp = new Client([
+            'handler' => $streamStack,
+            'http_errors' => false,
+            'timeout' => 0,
             'connect_timeout' => min(10.0, $timeout),
         ]);
 
@@ -193,8 +207,8 @@ final class BardiyaClient
     }
 
     /**
-     * Live events for one session. Requires a tracking credential; the stream
-     * reads from the read plane when it is enabled.
+     * Live events for one session. Requires a tracking credential; connects
+     * directly to the core base URL without request timeout or auto-retry.
      */
     public function streamSession(string $sessionId): TrackingStream
     {
@@ -204,7 +218,7 @@ final class BardiyaClient
             );
         }
         $url = $this->baseUrl . '/v1/tracking/sessions/' . rawurlencode($sessionId) . '/stream';
-        return TrackingStream::open($this->http, $url, $this->trackingApiKey);
+        return TrackingStream::open($this->streamHttp, $url, $this->trackingApiKey);
     }
 
     /**

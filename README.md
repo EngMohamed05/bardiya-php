@@ -4,7 +4,7 @@ Official PHP client for the Bardiya Map API: Places, Geocoding, Directions,
 Distance Matrix, Address Validation, map style and tiles, Tracking, location
 history, Realtime (SSE) and webhooks.
 
-- 39 of 39 published contract operations.
+- 40 of 40 published contract operations (including `getSessionIntegrity`).
 - Composer package, PHP 8.1+, Guzzle 7.
 - Two credential families kept apart (`X-API-Key` for maps, `Authorization:
   Bearer` for tracking).
@@ -13,13 +13,13 @@ history, Realtime (SSE) and webhooks.
 - Retries only safe-to-repeat operations; a write is never replayed.
 - Webhook signature verification.
 
-**Status: published.** Packagist serves `bardiyamap/sdk` version `0.1.0` from
-<https://github.com/EngMohamed05/bardiya-php>, tagged `v0.1.0`.
+**Status:** Packagist serves `bardiyamap/sdk` from
+<https://github.com/EngMohamed05/bardiya-php> (`0.2.0` release train).
 
 ## Install
 
 ```bash
-composer require bardiyamap/sdk:^0.1.0
+composer require bardiyamap/sdk:^0.2.0
 ```
 
 No VCS or path repository is needed: Composer resolves the package and its

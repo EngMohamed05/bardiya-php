@@ -136,7 +136,7 @@ class DistanceMatrixApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \BardiyaMap\Sdk\Model\DistanceMatrixResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\HTTPValidationError|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
+     * @return \BardiyaMap\Sdk\Model\DistanceMatrixResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\HTTPValidationError|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
      */
     public function distanceMatrix($distanceMatrixPublicRequest, $idempotencyKey = null, string $contentType = self::contentTypes['distanceMatrix'][0])
     {
@@ -155,7 +155,7 @@ class DistanceMatrixApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \BardiyaMap\Sdk\Model\DistanceMatrixResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\HTTPValidationError|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \BardiyaMap\Sdk\Model\DistanceMatrixResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\HTTPValidationError|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
      */
     public function distanceMatrixWithHttpInfo($distanceMatrixPublicRequest, $idempotencyKey = null, string $contentType = self::contentTypes['distanceMatrix'][0])
     {
@@ -204,6 +204,12 @@ class DistanceMatrixApi
                         $request,
                         $response,
                     );
+                case 402:
+                    return $this->handleResponseWithDataType(
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $request,
+                        $response,
+                    );
                 case 403:
                     return $this->handleResponseWithDataType(
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
@@ -211,6 +217,12 @@ class DistanceMatrixApi
                         $response,
                     );
                 case 404:
+                    return $this->handleResponseWithDataType(
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $request,
+                        $response,
+                    );
+                case 413:
                     return $this->handleResponseWithDataType(
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
                         $request,
@@ -282,6 +294,14 @@ class DistanceMatrixApi
                     );
                     $e->setResponseObject($data);
                     throw $e;
+                case 402:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
                 case 403:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
@@ -291,6 +311,14 @@ class DistanceMatrixApi
                     $e->setResponseObject($data);
                     throw $e;
                 case 404:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 413:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',

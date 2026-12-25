@@ -291,6 +291,18 @@
       "transport": null
     },
     {
+      "method": "GET",
+      "operation_id": "getSessionIntegrity",
+      "path": "/v1/tracking/sessions/{session_id}/integrity",
+      "plane": "core",
+      "security": "TrackingBearer",
+      "server_operation_id": "tracking_get_session_integrity",
+      "tags": [
+        "Tracking"
+      ],
+      "transport": null
+    },
+    {
       "method": "POST",
       "operation_id": "sendLocation",
       "path": "/v1/tracking/sessions/{session_id}/locations",

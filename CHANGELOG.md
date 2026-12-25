@@ -1,6 +1,12 @@
 # Changelog
 
-## 0.1.0 - unreleased
+## [0.2.0] — 2026-12-25
+
+- Added `getSessionIntegrity` (40/40 contract operations) and excluded `/stream` and `/integrity` from read-plane routing.
+- Dedicated `$this->streamHttp` (`timeout => 0`, no retry/read-plane middleware) for `streamSession()`.
+- Widened `Route::$geometry` (`mixed`) to deserialize both GeoJSON arrays and encoded `polyline`/`polyline6` strings.
+
+## [0.1.0] — 2026-11-29
 
 - Generated from the shared public contract `1.1.0` (39 operations).
 - Maps credential (`X-API-Key`) and Tracking credential

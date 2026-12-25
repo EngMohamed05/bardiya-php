@@ -63,6 +63,7 @@ class TrackingFleetBatchEvent implements ModelInterface, ArrayAccess, \JsonSeria
         'batteryPct' => 'int',
         'clientEventId' => 'string',
         'clientSeq' => 'int',
+        'deviceSignals' => '\BardiyaMap\Sdk\Model\TrackingDeviceSignals',
         'eventType' => 'string',
         'headingDeg' => 'float',
         'latitude' => 'float',
@@ -85,6 +86,7 @@ class TrackingFleetBatchEvent implements ModelInterface, ArrayAccess, \JsonSeria
         'batteryPct' => null,
         'clientEventId' => 'uuid',
         'clientSeq' => null,
+        'deviceSignals' => null,
         'eventType' => null,
         'headingDeg' => 'double',
         'latitude' => 'double',
@@ -105,6 +107,7 @@ class TrackingFleetBatchEvent implements ModelInterface, ArrayAccess, \JsonSeria
         'batteryPct' => true,
         'clientEventId' => false,
         'clientSeq' => false,
+        'deviceSignals' => true,
         'eventType' => false,
         'headingDeg' => true,
         'latitude' => true,
@@ -205,6 +208,7 @@ class TrackingFleetBatchEvent implements ModelInterface, ArrayAccess, \JsonSeria
         'batteryPct' => 'battery_pct',
         'clientEventId' => 'client_event_id',
         'clientSeq' => 'client_seq',
+        'deviceSignals' => 'device_signals',
         'eventType' => 'event_type',
         'headingDeg' => 'heading_deg',
         'latitude' => 'latitude',
@@ -225,6 +229,7 @@ class TrackingFleetBatchEvent implements ModelInterface, ArrayAccess, \JsonSeria
         'batteryPct' => 'setBatteryPct',
         'clientEventId' => 'setClientEventId',
         'clientSeq' => 'setClientSeq',
+        'deviceSignals' => 'setDeviceSignals',
         'eventType' => 'setEventType',
         'headingDeg' => 'setHeadingDeg',
         'latitude' => 'setLatitude',
@@ -245,6 +250,7 @@ class TrackingFleetBatchEvent implements ModelInterface, ArrayAccess, \JsonSeria
         'batteryPct' => 'getBatteryPct',
         'clientEventId' => 'getClientEventId',
         'clientSeq' => 'getClientSeq',
+        'deviceSignals' => 'getDeviceSignals',
         'eventType' => 'getEventType',
         'headingDeg' => 'getHeadingDeg',
         'latitude' => 'getLatitude',
@@ -331,6 +337,7 @@ class TrackingFleetBatchEvent implements ModelInterface, ArrayAccess, \JsonSeria
         $this->setIfExists('batteryPct', $data ?? [], null);
         $this->setIfExists('clientEventId', $data ?? [], null);
         $this->setIfExists('clientSeq', $data ?? [], null);
+        $this->setIfExists('deviceSignals', $data ?? [], null);
         $this->setIfExists('eventType', $data ?? [], 'location');
         $this->setIfExists('headingDeg', $data ?? [], null);
         $this->setIfExists('latitude', $data ?? [], null);
@@ -578,6 +585,40 @@ class TrackingFleetBatchEvent implements ModelInterface, ArrayAccess, \JsonSeria
         }
 
         $this->container['clientSeq'] = $clientSeq;
+
+        return $this;
+    }
+
+    /**
+     * Gets deviceSignals
+     *
+     * @return \BardiyaMap\Sdk\Model\TrackingDeviceSignals|null
+     */
+    public function getDeviceSignals()
+    {
+        return $this->container['deviceSignals'];
+    }
+
+    /**
+     * Sets deviceSignals
+     *
+     * @param \BardiyaMap\Sdk\Model\TrackingDeviceSignals|null $deviceSignals deviceSignals
+     *
+     * @return self
+     */
+    public function setDeviceSignals($deviceSignals)
+    {
+        if (is_null($deviceSignals)) {
+            array_push($this->openAPINullablesSetToNull, 'deviceSignals');
+        } else {
+            $nullablesSetToNull = $this->getOpenAPINullablesSetToNull();
+            $index = array_search('deviceSignals', $nullablesSetToNull);
+            if ($index !== FALSE) {
+                unset($nullablesSetToNull[$index]);
+                $this->setOpenAPINullablesSetToNull($nullablesSetToNull);
+            }
+        }
+        $this->container['deviceSignals'] = $deviceSignals;
 
         return $this;
     }

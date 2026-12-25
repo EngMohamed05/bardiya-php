@@ -137,7 +137,7 @@ class HealthApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \BardiyaMap\Sdk\Model\HealthLiveResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
+     * @return \BardiyaMap\Sdk\Model\HealthLiveResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope
      */
     public function healthLive(string $contentType = self::contentTypes['healthLive'][0])
     {
@@ -154,7 +154,7 @@ class HealthApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \BardiyaMap\Sdk\Model\HealthLiveResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \BardiyaMap\Sdk\Model\HealthLiveResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope, HTTP status code, HTTP response headers (array of strings)
      */
     public function healthLiveWithHttpInfo(string $contentType = self::contentTypes['healthLive'][0])
     {
@@ -198,6 +198,12 @@ class HealthApi
                         $response,
                     );
                 case 401:
+                    return $this->handleResponseWithDataType(
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $request,
+                        $response,
+                    );
+                case 402:
                     return $this->handleResponseWithDataType(
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
                         $request,
@@ -274,6 +280,14 @@ class HealthApi
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
@@ -496,7 +510,7 @@ class HealthApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return \BardiyaMap\Sdk\Model\HealthReadyResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\HealthReadyResponse
+     * @return \BardiyaMap\Sdk\Model\HealthReadyResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\HealthReadyResponse
      */
     public function healthReady(string $contentType = self::contentTypes['healthReady'][0])
     {
@@ -513,7 +527,7 @@ class HealthApi
      *
      * @throws \BardiyaMap\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
      * @throws \InvalidArgumentException
-     * @return array of \BardiyaMap\Sdk\Model\HealthReadyResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\HealthReadyResponse, HTTP status code, HTTP response headers (array of strings)
+     * @return array of \BardiyaMap\Sdk\Model\HealthReadyResponse|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope|\BardiyaMap\Sdk\Model\HealthReadyResponse, HTTP status code, HTTP response headers (array of strings)
      */
     public function healthReadyWithHttpInfo(string $contentType = self::contentTypes['healthReady'][0])
     {
@@ -557,6 +571,12 @@ class HealthApi
                         $response,
                     );
                 case 401:
+                    return $this->handleResponseWithDataType(
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $request,
+                        $response,
+                    );
+                case 402:
                     return $this->handleResponseWithDataType(
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
                         $request,
@@ -633,6 +653,14 @@ class HealthApi
                     $e->setResponseObject($data);
                     throw $e;
                 case 401:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+                case 402:
                     $data = ObjectSerializer::deserialize(
                         $e->getResponseBody(),
                         '\BardiyaMap\Sdk\Model\BardiyaErrorEnvelope',

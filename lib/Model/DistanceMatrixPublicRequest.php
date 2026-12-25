@@ -342,7 +342,7 @@ class DistanceMatrixPublicRequest implements ModelInterface, ArrayAccess, \JsonS
     /**
      * Sets destinations
      *
-     * @param \BardiyaMap\Sdk\Model\PublicCoordinate[] $destinations destinations
+     * @param \BardiyaMap\Sdk\Model\PublicCoordinate[] $destinations The default deployment accepts at most 25 destinations and at most 625 elements (origins x destinations). A larger request is rejected with 413 request_too_large. The schema bound stays looser than the enforced limit so a deployment that raises MAPS_MAX_MATRIX_ORIGINS / MAPS_MAX_MATRIX_DESTINATIONS / MAPS_MAX_MATRIX_ELEMENTS is not rejected here; read the enforced values from GET /console/services quota or the documentation.
      *
      * @return self
      */
@@ -375,7 +375,7 @@ class DistanceMatrixPublicRequest implements ModelInterface, ArrayAccess, \JsonS
     /**
      * Sets origins
      *
-     * @param \BardiyaMap\Sdk\Model\PublicCoordinate[] $origins origins
+     * @param \BardiyaMap\Sdk\Model\PublicCoordinate[] $origins The default deployment accepts at most 25 origins and at most 625 elements (origins x destinations). A larger request is rejected with 413 request_too_large. The schema bound stays looser than the enforced limit so a deployment that raises MAPS_MAX_MATRIX_ORIGINS / MAPS_MAX_MATRIX_DESTINATIONS / MAPS_MAX_MATRIX_ELEMENTS is not rejected here; read the enforced values from GET /console/services quota or the documentation.
      *
      * @return self
      */

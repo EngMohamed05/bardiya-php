@@ -57,84 +57,84 @@
       "sha256": "56258d3e02e790b1fc8059af860dd64cf9625cb5472da5ed06f80477f2208ad1"
     },
     {
-      "bytes": 12486,
+      "bytes": 12819,
       "path": "contract/baseline/operations.json",
-      "sha256": "cde0b9b96ad21b1563dedb5a016dccde4eca268061fe333477fc554d699e2e75"
+      "sha256": "8aa00e5409cc087a338a457e3ec1bde49d1ce8a0d8d8030f19c6aea805c0e233"
     },
     {
-      "bytes": 1663,
+      "bytes": 2040,
       "path": "CHANGELOG.md",
-      "sha256": "ab289c96556bb0bf4cd4b30d027f569b62ac56518a14bf498175575526ee57b6"
+      "sha256": "cbed04478eace17a417d131a2ce6dd415cb68c3cd7b56e81ab8b8083f89339db"
     },
     {
-      "bytes": 1398,
+      "bytes": 1345,
       "path": "composer.json",
-      "sha256": "ec81b26171da14dc99406bd43c328649fec8d7c35f1bc3a40cb74a20f0a35630"
+      "sha256": "c8277b97afd3525c7bc039502d44712cbd691d9064cbdc054a00412ce2510426"
     },
     {
-      "bytes": 24495,
+      "bytes": 24576,
       "path": "lib/Api/AddressValidationApi.php",
-      "sha256": "9eb0ae20b9ba5bbec63e3f7dba3e67a26af068e89fda0c91e56eb5c8e5018dbc"
+      "sha256": "4dcbc43f788afff27b7417eeb300620d51d4d8fb1d042f2c542301a2029cb1b8"
     },
     {
-      "bytes": 68488,
+      "bytes": 69241,
       "path": "lib/Api/ClientTokensApi.php",
-      "sha256": "8896616a0398a2823ecc1c2063188c34b161b4536578d927526606143d74d5ca"
+      "sha256": "aa79ed1f52580626b698b604cf3f982863e96f7b8a3ac5fdbb56a7b77381a4fa"
     },
     {
-      "bytes": 25507,
+      "bytes": 26268,
       "path": "lib/Api/DirectionsApi.php",
-      "sha256": "e46c4b7b5004e125c101d39c3b9175e8af2782e72759c201e7d2cfe74462b470"
+      "sha256": "02174fbede784e793b7fff4bd02980cfe46b1dfbfdfaecd8b90e0e12fea31121"
     },
     {
-      "bytes": 24353,
+      "bytes": 25124,
       "path": "lib/Api/DistanceMatrixApi.php",
-      "sha256": "ccbb906b9740da64cae0b9d485b974df266f94179a788de45e6187ed297ae8ac"
+      "sha256": "2bba10c3602391d1238affb1b4eafe70a346fafb27f659544dbe4b860c7ece55"
     },
     {
-      "bytes": 50308,
+      "bytes": 50503,
       "path": "lib/Api/GeocodingApi.php",
-      "sha256": "69e592a158080173abd149d008a828783949d029ae52ae4060b121f5f60dbfd9"
+      "sha256": "892fd93a803c39546ab23293af7739940672ad1ae9a1dbcb5f48de624fcf097b"
     },
     {
-      "bytes": 36218,
+      "bytes": 36665,
       "path": "lib/Api/HealthApi.php",
-      "sha256": "b955ab1f55f9af0bc32d444b98350ab53eeee695cbf630ed07d31e9a2f319d9c"
+      "sha256": "9d647509fb5e2ada11b69a6ef910fb318253a0eb12b9d6dc7dae7952101abff9"
     },
     {
-      "bytes": 40512,
+      "bytes": 40849,
       "path": "lib/Api/MapsApi.php",
-      "sha256": "a20e58e75cb7820b70a5a0fcd744316890178ae1e38abc52c30087eb2a9dba1e"
+      "sha256": "eb8c5ac2b2bf08fc33c9e7b4d34685ccdc644a15b26e43d7d5ee3b9aa49db2a8"
     },
     {
-      "bytes": 70096,
+      "bytes": 70515,
       "path": "lib/Api/PlacesApi.php",
-      "sha256": "35640429f556dcc84dfaed16b5b74d940147e0a3d965423cfaa143f31f78cf40"
+      "sha256": "bd430b771988281e402e2edf20696c2b453edef0552fecd666bd0f35a3aadf0a"
     },
     {
-      "bytes": 54089,
+      "bytes": 54502,
       "path": "lib/Api/SubscriptionsApi.php",
-      "sha256": "7caebccf043f7c4c2d265bbcb5c3f331bfc6b9dc62a19de2d79c849f7e5cc4a4"
+      "sha256": "d65b36e91bf2a7a249a8787cc8275d6065e3a6a557b64b3322cd976f24bab7db"
     },
     {
-      "bytes": 208113,
+      "bytes": 230374,
       "path": "lib/Api/TrackingApi.php",
-      "sha256": "dd715a896978d518d1ff3afd258d930884d0271e961d8210f73db50703e12d01"
+      "sha256": "e63a866d042a51a697add4eb266229790aa46600a818b048b34a5d570c506444"
     },
     {
-      "bytes": 120335,
+      "bytes": 122254,
       "path": "lib/Api/WebhooksApi.php",
-      "sha256": "d10520ba3f716509bcd9644f58830de4678a88e8a4df64e6f3704ce63962c474"
+      "sha256": "90de7dd07a8202223fa9ddf691c147554fadb049fcdd8043f2e07fc34100103c"
     },
     {
-      "bytes": 3836,
+      "bytes": 3717,
       "path": "lib/ApiException.php",
-      "sha256": "0dcb18012a0f3c38b69f59b00a199ac0a4df3df178b2a6fa246ad1afe039992a"
+      "sha256": "7832e850c76fb66bfc92007d8ff3c599a04b342eba67f3a41bec808306da785e"
     },
     {
-      "bytes": 9311,
+      "bytes": 9966,
       "path": "lib/BardiyaClient.php",
-      "sha256": "e37ab365838b423a8297c6c1746f639cf1ba224f076c26ac63e7295e9011589c"
+      "sha256": "c9b19a7a27469fbe8df550d2a3e8a80c2768a80b801b16391c2745cbe31bcdac"
     },
     {
       "bytes": 8098,
@@ -142,24 +142,24 @@
       "sha256": "d0c15a8089a5e4ab3b4ef16bd8ddf742df4e0ad2f762afff5c9ea5ff6d22951c"
     },
     {
-      "bytes": 10804,
+      "bytes": 10928,
       "path": "lib/BardiyaTransport.php",
-      "sha256": "126c9c6d7e8bed32312b7f5d7ecb6d26a56c238203aed1dc65568dc089092601"
+      "sha256": "62bbc293895475179ee728beedcf959b3b965ae31458832708ae9bf246db3371"
     },
     {
-      "bytes": 15405,
+      "bytes": 14813,
       "path": "lib/Configuration.php",
-      "sha256": "a7d36994322300b9edf285cf2522c3eda658f21c3b9345c8e9b6145337307363"
+      "sha256": "c843d0f005df31346353011e1d2c406693770f127db22a8dc6486fd16a65f038"
     },
     {
-      "bytes": 7653,
+      "bytes": 7407,
       "path": "lib/FormDataProcessor.php",
-      "sha256": "4288889caa98c9f0c93a0c2d9c32cfd3ea5dce20569201aa4bba9f8aaab9e01d"
+      "sha256": "ebaf5780a91048fc101dc1082af18456f188bb56437bbda9a6cff0e0039889e2"
     },
     {
-      "bytes": 9608,
+      "bytes": 9335,
       "path": "lib/HeaderSelector.php",
-      "sha256": "ec53b334e486d1a1095d881173806256b28e56d96fa2037c04b429986b8c02f1"
+      "sha256": "533f024fd3472292d3d30a19209badffcf77510460bf25b2814f3a76d5d36281"
     },
     {
       "bytes": 1712,
@@ -167,329 +167,359 @@
       "sha256": "cba963b4cc312137db836089bd3dc115c401e8d646285fc717b6832fdf3cb12f"
     },
     {
-      "bytes": 15585,
+      "bytes": 15005,
       "path": "lib/Model/AddressComponents.php",
-      "sha256": "ec5daa0b37c9d977d6b088bdc21b3ad26ac009fcd634d063a5e3013740bcc7ba"
+      "sha256": "cb6fc3e8d92d15a2add490f67f686861e2bf252a8f359e8e62ae7f9d91b41bba"
     },
     {
-      "bytes": 11807,
+      "bytes": 11380,
       "path": "lib/Model/AddressValidationPublicRequest.php",
-      "sha256": "43e0d6b4198b1e10492ae5f5c2819599e541e32142a73d1f7addd8e9984f9fa6"
+      "sha256": "03c71b09ae1681fee1ae95b0a5faa2af40e6b91a3d1576701abd0b99619ab451"
     },
     {
-      "bytes": 16485,
+      "bytes": 15882,
       "path": "lib/Model/AddressValidationResponse.php",
-      "sha256": "7a45ab801746e4fd908ca3755ee65c8f49feb261e4c3da31dea17fc229a1b0de"
+      "sha256": "4ebe60848e823ebad40979e7490d9b14c71426b6b6648035dc3cdb2b623b81e8"
     },
     {
-      "bytes": 11167,
+      "bytes": 10751,
       "path": "lib/Model/AddressValidationResponseValidation.php",
-      "sha256": "a8d107515c8ee3ac96047f0fb944cb2cffd81641de6e360b98a2564397cf590b"
+      "sha256": "f77f55f70675fd0d7dba7f270dc86f7f7c9368d5938c27667f3c25b7424bc655"
     },
     {
-      "bytes": 13330,
+      "bytes": 12831,
       "path": "lib/Model/AdministrativeArea.php",
-      "sha256": "42d3cb42b2719f5147216c7e8b3d2dc652028a51d2dfcfe47c6d38059dbb8a6b"
+      "sha256": "8038ae315fae02daf7ae694b363031accd05458076e9fca0978ee5866448d864"
     },
     {
-      "bytes": 13032,
+      "bytes": 12542,
       "path": "lib/Model/AutocompleteResponse.php",
-      "sha256": "69008ba7df26b359195b9dde06aa54ee09717d4a43ed266788e720a4197b2d12"
+      "sha256": "b590ef0f7316bdfcd109418b5beed6c5ff335806acaf37ed69d119145c314451"
     },
     {
-      "bytes": 17347,
+      "bytes": 16696,
       "path": "lib/Model/AutocompleteSuggestion.php",
-      "sha256": "d7f8a5cb3b87be0528cd5ad7a7da5bd0989bede1fe2050c07c9a495f6c0fb19f"
+      "sha256": "4abc47607d52ed20fbbf99506bbe5bee127cc46893666ce1db39da582663c49a"
     },
     {
-      "bytes": 10907,
+      "bytes": 10495,
       "path": "lib/Model/BardiyaErrorEnvelope.php",
-      "sha256": "6eb5a65132f65ba512d5afc656d3396ec0a93307e162fba4202e1d6bb76eb2dd"
+      "sha256": "dc97baf289d772a79461ea04cc06c11b86941a24e7515aa9ebdc814cecc88c1c"
     },
     {
-      "bytes": 13647,
+      "bytes": 13124,
       "path": "lib/Model/BardiyaErrorEnvelopeError.php",
-      "sha256": "678b8797e99c050535f05116a3913177edac0f1f290d67e92eac107fabb03f6e"
+      "sha256": "605bc4a714642db39a24631a2a7537c55afec8bf937c024b9b429ea06c9093dd"
     },
     {
-      "bytes": 16848,
+      "bytes": 16212,
       "path": "lib/Model/ClientToken.php",
-      "sha256": "0460b3e3a7eb67512f71ac84b99f4a50addf56001dffea2ec124b0ed53eae4d4"
+      "sha256": "e4dd30f080fe2a73e6b5e421c6f64b83dda4ff1fabb4b54fe18a0380639b3dd3"
     },
     {
-      "bytes": 11772,
+      "bytes": 11323,
       "path": "lib/Model/ClientTokenList.php",
-      "sha256": "568f0e11aa5139e0d66c964e3d0cc63712631f59ebf961012c606ea9e01219b0"
+      "sha256": "f88a77840fc3630a3e4c2f18ed85014146ef2b0546b5f49ee50111a2b6be0c1e"
     },
     {
-      "bytes": 18684,
+      "bytes": 17975,
       "path": "lib/Model/ClientTokenMinted.php",
-      "sha256": "3b5d8bd0638a656bf31e6f6000ee28983345f396caf16f8d7c85f9fa49bc83cd"
+      "sha256": "9826d3239535137a3d5789f8310cc33d51f2c966d26e97fc51703f87f069c0f9"
     },
     {
-      "bytes": 13252,
+      "bytes": 12773,
       "path": "lib/Model/Coordinate.php",
-      "sha256": "c491ff60d80d2125ccf50a2abee56d0f8d190d5676a6fe5f8730cc0ba5e24629"
+      "sha256": "e95d4c55b6004f2a46e042e844fff6feab2c8b180066b6f415f989dbb24758d0"
     },
     {
-      "bytes": 21313,
+      "bytes": 20577,
       "path": "lib/Model/DirectionsPublicRequest.php",
-      "sha256": "eb0dfd1f3aafc403dcc2922e88ea4288819ccdc833e823750e7ac02dc0442e45"
+      "sha256": "36eed1f8a65daeb1a0b197f3c539cbd74f6fa4a6380a9dd0e56f9548df931260"
     },
     {
-      "bytes": 22682,
+      "bytes": 21886,
       "path": "lib/Model/DirectionsResponse.php",
-      "sha256": "c3017164acc787fa2a28c7c5469f05f6551c2e10af54ef88156dac4c72192f67"
+      "sha256": "ace1a27e6b9e191e078ce196e99a2270dd3ace811eb7badbc6c1eb7cf39fa3a4"
     },
     {
-      "bytes": 15085,
+      "bytes": 15398,
       "path": "lib/Model/DistanceMatrixPublicRequest.php",
-      "sha256": "46b36964a6f52caec849c5ee196bc3e36a586c5d09740ed0aaa80f528ee2dacb"
+      "sha256": "01301f2db01e85356e4f81f8c42c3dd973a5208f6cb28d4da6906368b4feea61"
     },
     {
-      "bytes": 15776,
+      "bytes": 15219,
       "path": "lib/Model/DistanceMatrixResponse.php",
-      "sha256": "ae47433aa42290924070c5085d2c22f0158064ab53a573413d37eb7e532cea72"
+      "sha256": "783d77d1ef2118502161c5ab67c8f4e735633a3bc8534706581d7009d5c3f975"
     },
     {
-      "bytes": 14841,
+      "bytes": 14273,
       "path": "lib/Model/GeocodeResponse.php",
-      "sha256": "2715277759d44e77885aea101050661bcba00e131eff0de02d202753b4e6e42f"
+      "sha256": "8878ff8a5366aad7b9e6e25635d87a1b94c243624f58c96a23bb5d884218f4ca"
     },
     {
-      "bytes": 27197,
+      "bytes": 26212,
       "path": "lib/Model/GeocodeResult.php",
-      "sha256": "177311fc9de9b2ef7ebea642600ba5c7410dbd90e720ca8b458b2a9110be13f3"
+      "sha256": "8da61d1211a1260442969e3ab10751e7ba09ff679aa1932cee19647510b47982"
     },
     {
-      "bytes": 11880,
+      "bytes": 11436,
       "path": "lib/Model/HealthLiveResponse.php",
-      "sha256": "52b5b5dde429278ec3bcfbade79e964fc222fe34ebd0a8b472e664f6b1ff79e7"
+      "sha256": "625f6071752ae3ab861ef1e29f8abf311832f2bff911dff9f982ae141d8c1435"
     },
     {
-      "bytes": 19664,
+      "bytes": 18937,
       "path": "lib/Model/HealthReadyResponse.php",
-      "sha256": "d6be0f3b3dc9e296ccc680386fa7933149dc966395df3d68ef761594d6d3b456"
+      "sha256": "09641476c1bfb5dd7f6bf58f7580814d34023d71504c32cb735f9746f372f7db"
     },
     {
-      "bytes": 14396,
+      "bytes": 13864,
       "path": "lib/Model/HistoryPage.php",
-      "sha256": "9f223ae4df80518a6babae8551e2f7679ede78abec8a0ffcc88075a86fe445a5"
+      "sha256": "07cec3d5fe2cc0c0691fda2862d8a20486029f93897413354dc89e8d87769ab6"
     },
     {
-      "bytes": 26054,
+      "bytes": 25124,
       "path": "lib/Model/HistoryPoint.php",
-      "sha256": "58d95ec4c2c398951b74feeb748060f0800f88f8e6b42d264f7a8685826421d4"
+      "sha256": "ef0220936220ba31d3ce49cbbd2a5bc9d4f56e2c2e85b076ad80df50086167ba"
     },
     {
-      "bytes": 10788,
+      "bytes": 10379,
       "path": "lib/Model/HTTPValidationError.php",
-      "sha256": "ef7fb2bd7512e38dffbf139172a21942c903588b9cf70761b61ceb0216a8afbf"
+      "sha256": "88f1fc5c74b5b506dca8d59203d44f88eaab2447ce5f02adde2156ea7b7889f3"
     },
     {
-      "bytes": 14029,
+      "bytes": 13498,
       "path": "lib/Model/Landmark.php",
-      "sha256": "cdfff1aa9f3a3c0d1932df0f4965c89088a280a0a855b6e03243904124a9bbb9"
+      "sha256": "0c3719fabd69cffdc4d2dd9bb23ae6d9355b5cb43bf82866cae001c4f26f4367"
     },
     {
-      "bytes": 9945,
+      "bytes": 9564,
       "path": "lib/Model/LocationInner.php",
-      "sha256": "23551cd420f3d411760d1e55c896666195aa6f5978d9f1192b9d518dd1c9c5e8"
+      "sha256": "0ad00b747e780a1a4d3b24a9eaee1b950f6c7e763458d54e00b08669c3e28047"
     },
     {
-      "bytes": 13926,
+      "bytes": 13403,
       "path": "lib/Model/MatrixCellError.php",
-      "sha256": "176d36bc37099e9ac16f58dabbec1d52eadbdaf67b41a693fecd9928d9888fec"
+      "sha256": "3698c83e4c97e594558f02304206cd6e5edd2f7e887543d08dd8d674545fccca"
     },
     {
-      "bytes": 3333,
+      "bytes": 3222,
       "path": "lib/Model/ModelInterface.php",
-      "sha256": "6ed0d63b9d2bce6dd07e1990be47aa44443879823a43f39494b63659cca7ffe7"
+      "sha256": "b4145922cd07ec733b378e32c696253583f3e1223c0d8f0689b5b2966ecf0d6d"
     },
     {
-      "bytes": 33755,
+      "bytes": 32555,
       "path": "lib/Model/PlaceDetails.php",
-      "sha256": "d3a6a1d4a40ead6f529d9d67bc9f2e076c1f650a16959453dbe5684e02baa265"
+      "sha256": "6897681454e390b8f5302a257339a5abc1803b2d8708a11253845f1304b1e1e8"
     },
     {
-      "bytes": 13817,
+      "bytes": 13290,
       "path": "lib/Model/PlaceSearchResponse.php",
-      "sha256": "981e0e4e9cfaa62d079c0b7c4de27ee88913f2e6a66f115d10b1f86cc0cb6056"
+      "sha256": "39c5bc2af4caf231959132678ea1a0ce7b169b64297ae676ab84ab0b2559a2c2"
     },
     {
-      "bytes": 25536,
+      "bytes": 24597,
       "path": "lib/Model/PlaceSummary.php",
-      "sha256": "5b7c8ead458b183f57b4a4709183255e7c3153785969af3bceb501590543e523"
+      "sha256": "8b1c8928e9e21b1b30822fb530f53135877125dc13c7727d07be32993c349735"
     },
     {
-      "bytes": 13378,
+      "bytes": 12892,
       "path": "lib/Model/PublicClientTokenMintRequest.php",
-      "sha256": "6e7cc6e3a9f348efb720da7d05b8b3dd16b98697fc9838d6845e3fda892195d7"
+      "sha256": "72c7112612c1ced069921e26822828d659da30b9724acab955a1b31a8670311d"
     },
     {
-      "bytes": 13332,
+      "bytes": 12853,
       "path": "lib/Model/PublicCoordinate.php",
-      "sha256": "e32f40ad4073e75f0d041b8597fa95c66313809e9e784c27059360e4623dd646"
+      "sha256": "e7fb174de0870937db9026693afca0389c1160c876b0ee4da8e50cf88965e521"
     },
     {
-      "bytes": 13543,
+      "bytes": 13048,
       "path": "lib/Model/PublicIngestBySubjectCreate.php",
-      "sha256": "c7ab23f204475fd2fbfe837b1a1dfe576dca5c0841b88ebcdfcb4fd39027ad23"
+      "sha256": "1f206ea47ec86f1156b9869f28fc8c2725f1a1fa9d426e046568b3c61309a429"
     },
     {
-      "bytes": 15616,
+      "bytes": 15199,
+      "path": "lib/Model/PublicIntegrityEventItem.php",
+      "sha256": "1056542b00a45957f1dbf437b555827f306bc725314348c5e35f179b1be8d33f"
+    },
+    {
+      "bytes": 18395,
+      "path": "lib/Model/PublicIntegrityRoadMatch.php",
+      "sha256": "664fe18ad6a762af3bbadb6db1c58b6d7bbc7b16b1d189227255bad693f384b6"
+    },
+    {
+      "bytes": 17187,
+      "path": "lib/Model/PublicIntegritySilenceGap.php",
+      "sha256": "ef3e8995811ac71383e6fa359de93614b4e8a335c6e61acbb4f08f743fd2b84d"
+    },
+    {
+      "bytes": 17648,
+      "path": "lib/Model/PublicIntegrityTrustSummary.php",
+      "sha256": "14a50ae23b0033dc7e28edd52f2fcdc4bdde6b8fe809f123c0edae85db651bfa"
+    },
+    {
+      "bytes": 15068,
       "path": "lib/Model/PublicSessionCreate.php",
-      "sha256": "1aba6c5e6ac7f6e28e564354cb0f932c2fa5c29a69d42cb026339ec07137ba80"
+      "sha256": "383312204fa8cd07a7a899eef4677e9c1d7b105e19c9bcfbb00b0df0abb0a102"
     },
     {
-      "bytes": 13041,
+      "bytes": 21747,
+      "path": "lib/Model/PublicSessionIntegrityReport.php",
+      "sha256": "c50f9dd35008060f2d5f15ade720cccb9868a435aca1429cafb9ba2dab8bfcf2"
+    },
+    {
+      "bytes": 12551,
       "path": "lib/Model/PublicSessionListResponse.php",
-      "sha256": "6e71b913068006dacce9c31f72f8f788619fbd9947399bff15b0d1066690d41c"
+      "sha256": "ae0db9d57af63a291a89bfd37638dca833840658ff6f9646806f89f6ed010433"
     },
     {
-      "bytes": 21868,
+      "bytes": 21062,
       "path": "lib/Model/PublicSessionResponse.php",
-      "sha256": "aed05cfa1bd30ab2366eacf9d6e747fbf4d72064a07b153931a9f28d0a1fcb2a"
+      "sha256": "eff0e340675de37f24cb772fa0d3dfe5816fc3a3e006ffc7c265fdfebd314bd5"
     },
     {
-      "bytes": 22233,
+      "bytes": 21419,
       "path": "lib/Model/PublicStateResponse.php",
-      "sha256": "c411083833cb4a6cb6fcba22b5b0667e68117ea8a6ce64f7a4b152b3d24fd38b"
+      "sha256": "d150ff7b47b99b6d00c5658338146b429f759ed64b8dc300f3dbf2fe50cd28cd"
     },
     {
-      "bytes": 13294,
+      "bytes": 12821,
       "path": "lib/Model/PublicSubjectRef.php",
-      "sha256": "6b9a6933e97e7714823a123d5ad8bcf9fb00512c23b80e1dd0476bcc90f24ae9"
+      "sha256": "68870e40cd0460d9c3dcc3dba6307c4ad3cee51251a335e028cb1a8219ab4eb0"
     },
     {
-      "bytes": 12487,
+      "bytes": 12030,
       "path": "lib/Model/PublicSubscriptionCreate.php",
-      "sha256": "56ddc5890bb397bbafc40d6d0ea4d8c70470c3adaece28c6f33b3d3033fc969e"
+      "sha256": "d1ac79f02f8522c0b063174a8a5d730bf7a4f8746f6abbdd264e147a41542ced"
     },
     {
-      "bytes": 15776,
+      "bytes": 15196,
       "path": "lib/Model/ReverseGeocodeComponents.php",
-      "sha256": "f23ec4d103bf4b5b1bb71d6b24d5e30178ca2ed060c99138054aa38945119e76"
+      "sha256": "890b7f7c64429272f0b0bb197bf668b512925ee2dd9700dca1b2db1b982548da"
     },
     {
-      "bytes": 21100,
+      "bytes": 20352,
       "path": "lib/Model/ReverseGeocodeResponse.php",
-      "sha256": "51e7b3e7a74b253331b8bf324dc79855e979cda6d485c9644bcda871ca9f230c"
+      "sha256": "6ce5cae2c1189d8debf57ade64e804e91cb24f2f16205dc8ada20509afdedaa9"
     },
     {
-      "bytes": 16506,
+      "bytes": 15968,
       "path": "lib/Model/Route.php",
-      "sha256": "56c0105ae6dc9a6ab62c6e19e157d5b606d59b98ba7cba7683d39a846add5cd1"
+      "sha256": "6eddaa86bb4eab05a34fb35d9fc7d92d73928ed8955e8e4944af5c55ced53df1"
     },
     {
-      "bytes": 12974,
+      "bytes": 12480,
       "path": "lib/Model/StreetMatch.php",
-      "sha256": "e1b248e46d35901998c499855ebfefaa15c6d7e13511cc955de73dc928805bdf"
+      "sha256": "4a38d96de3228bf1d9f17cf6428bf6d02181a6d42d595db25ae24bd228ab7f25"
     },
     {
-      "bytes": 14755,
+      "bytes": 14195,
       "path": "lib/Model/Subscription.php",
-      "sha256": "d20006f03039f12fd0f981b1a1683908fbdb0064268116a7599d8216d881f0f2"
+      "sha256": "164e029b684b76ff50af7343669f71b50d9b4cb0bc2cf3d0a275777f24d419bc"
     },
     {
-      "bytes": 11779,
+      "bytes": 11330,
       "path": "lib/Model/SubscriptionList.php",
-      "sha256": "d12422be0ca670e00d732845857649c31dbea91582e16dfcf6fc4a0d1e46acd5"
+      "sha256": "ef4b7f6d2eaa4b3e7102f7edb5266ae2b9b037b95e195e9cc23074ae1c7f553e"
     },
     {
-      "bytes": 20482,
+      "bytes": 19735,
       "path": "lib/Model/TrackingBatchEventResult.php",
-      "sha256": "1db6c11c472f6726af0041fb398bd7a8db3ec4982ea4c90e559be0c10edb65cd"
+      "sha256": "716566ccc4f293abe0ce35195d24a60ac578a604e7023d636e3b97bdb17b5eb0"
     },
     {
-      "bytes": 11544,
+      "bytes": 11123,
       "path": "lib/Model/TrackingBatchIngestRequest.php",
-      "sha256": "21a87d01087603afe579b77983493526fde28f635dcfb8f439637062e0773ac9"
+      "sha256": "332b271662edc73d90e852f47803b655bd1699cdcca240b4cb57940a293dc2ab"
     },
     {
-      "bytes": 15494,
+      "bytes": 14933,
       "path": "lib/Model/TrackingBatchIngestResponse.php",
-      "sha256": "dc9e8adcf9e848f2afb9e2cbe49e956d1b3ce5ea5fa581f1be0cdef5b3d830a9"
+      "sha256": "c60ab985b34c41f1f80d83c7a34e0c586a79c7397fff11ea93828de7031d6f03"
     },
     {
-      "bytes": 11163,
+      "bytes": 10750,
       "path": "lib/Model/TrackingCredentialResponse.php",
-      "sha256": "da9ba8c4571759c3fd0f21bb94c344b024bbbe858e2ddadc2a99dd6720cd7374"
+      "sha256": "7c94856338a370bafa2b8ac35d01594f847d3beacf43d52bd76f1c6805b88507"
     },
     {
-      "bytes": 25773,
+      "bytes": 30744,
+      "path": "lib/Model/TrackingDeviceSignals.php",
+      "sha256": "a33ea55e4238c23a8581022e4ac680d8213c7ae4be1e246760ec30bbb19aa884"
+    },
+    {
+      "bytes": 26209,
       "path": "lib/Model/TrackingFleetBatchEvent.php",
-      "sha256": "e1074b66a56510ec5a2be7434343955909303603cfac945df925b652a103fbcb"
+      "sha256": "014a1253f248ad49532093dd02ae8771780db0604b9eb935d4f89e00bf1cecb8"
     },
     {
-      "bytes": 21481,
+      "bytes": 20697,
       "path": "lib/Model/TrackingFleetBatchEventResult.php",
-      "sha256": "70e46f135df008495fae391c206132cfcf15ff6cdbc686778782a15284fd295b"
+      "sha256": "0d9a66b1ffa06595d34e11f0e0749b4ac07449f6375943ab3830ce8cccf3810f"
     },
     {
-      "bytes": 11477,
+      "bytes": 11056,
       "path": "lib/Model/TrackingFleetBatchIngestRequest.php",
-      "sha256": "26d5c0fe38a4b34894f21c6100c61f5aebda735e4ab2e7e70f3f7585b0873025"
+      "sha256": "bc4a86ff765d2dc00d3895c1d62d4bbf3f58a275f6d322e3daf1adb8aa9740c2"
     },
     {
-      "bytes": 15513,
+      "bytes": 14952,
       "path": "lib/Model/TrackingFleetBatchIngestResponse.php",
-      "sha256": "b42ee3e7e639e67a9c77df948002ab76da3d8e8a41beacc15aa1683af55d2e5f"
+      "sha256": "bad89c67a88da55e7ba0a6e6013212f48d72924912a88f6cf40949c58a1c7d32"
     },
     {
-      "bytes": 25965,
+      "bytes": 26422,
       "path": "lib/Model/TrackingIngestEventCreate.php",
-      "sha256": "bde0697d885bb0e4022ba75aa07c9e1abbaf6eaaf3c381240c283d1fb37b84a8"
+      "sha256": "2b6f062c4421a66d788cabd3e4cc0a264f47ec5b4333f7123db9672c2dc08987"
     },
     {
-      "bytes": 17343,
+      "bytes": 16712,
       "path": "lib/Model/TrackingIngestResponse.php",
-      "sha256": "ad1a6378c646f8ebc72ec698bfd73e39c9f5dda16ce492d2931e2de233d63d89"
+      "sha256": "41f9bbf9dadb9a3fbb377f42b39c4db19df711b04bcbdef901e960b2d851f685"
     },
     {
-      "bytes": 14294,
+      "bytes": 13733,
       "path": "lib/Model/ValidationError.php",
-      "sha256": "865bfe3fe3d6af3be2e8915b1f5d39e6c4366fe74e64feb7f0dc10ef4e04fe8a"
+      "sha256": "d2a45c0a53cd95604791baf8071c0c426ad3aa7764217619020e9507c7dc0e2a"
     },
     {
-      "bytes": 13374,
+      "bytes": 12876,
       "path": "lib/Model/Waypoint.php",
-      "sha256": "7c84b45195f745a68733194cc66a972bb5624a2365ff44c65027cb3bf83e2d99"
+      "sha256": "6c76f535ef9fdb7ffc12232356ee8c14bc3c42831a429205003fe3f9d2a787cd"
     },
     {
-      "bytes": 13504,
+      "bytes": 13026,
       "path": "lib/Model/WebhookCreate.php",
-      "sha256": "87e48e4d1dfeb043a6717b1adc90679f5954f3f1393e2eeabfab6d9de22ee5e7"
+      "sha256": "b0c5d489dafcc8c6de86c069587d5a151a9a2b14091c0b8f9ed85f9450d414fa"
     },
     {
-      "bytes": 13055,
+      "bytes": 12565,
       "path": "lib/Model/WebhookDeliveryListResponse.php",
-      "sha256": "01cca21304f88b1defdad34e356ba7cdb1000cdd23569aed8f1605e96b8b9047"
+      "sha256": "649260492790c5a9712674f839fa502b44729799406485b1fb83c72902bce326"
     },
     {
-      "bytes": 23959,
+      "bytes": 23083,
       "path": "lib/Model/WebhookDeliveryResponse.php",
-      "sha256": "6a5d13292f3c9d0937400a14f67b17b137b566b2db5df682fefe7733dea3a9a6"
+      "sha256": "7e4f92478e0b340c6164b151b3bd306c8c3df59d38e03ad7171a0982714d4915"
     },
     {
-      "bytes": 12999,
+      "bytes": 12509,
       "path": "lib/Model/WebhookListResponse.php",
-      "sha256": "585a27d3a1d34d4be66a25ffbd54aec379a8f4524d23db881da363ee68d932af"
+      "sha256": "8b89dfd5f236c4d241e3bbb1defb16611d28f74c0954c0728e75214a00e9e8cc"
     },
     {
-      "bytes": 17847,
+      "bytes": 17172,
       "path": "lib/Model/WebhookResponse.php",
-      "sha256": "b8795836796caeb8adaee25ef5b9faa4dab06b44b2c79c9bd109b079b6492345"
+      "sha256": "209fcd302ffd9aff61bdd71f2f074e37c0d026957e2c361bd95023e5ff46ecec"
     },
     {
-      "bytes": 15283,
+      "bytes": 14756,
       "path": "lib/Model/WebhookUpdate.php",
-      "sha256": "aa1f03e8c04f579432d504f1f50839bc7287163104b729b875e6027a4b87b897"
+      "sha256": "46e32e9e8ac1041e6a59bc32200610875c16491f706dc780da56f67392903e1e"
     },
     {
-      "bytes": 22690,
+      "bytes": 22087,
       "path": "lib/ObjectSerializer.php",
-      "sha256": "cd2f178ca4a370ea033c572bf3521c8cdd9b99307213a1751f69184f2a905fad"
+      "sha256": "6254d47d79985270567d13b4776a4c6576d8d99c71bded9565fe0b257fe6d6c1"
     },
     {
       "bytes": 674,
@@ -522,14 +552,14 @@
       "sha256": "b5b9b36ef56b93244306d6eea6701b40d2850d9b240695899ff357b5e20a6e93"
     },
     {
-      "bytes": 4420,
+      "bytes": 4529,
       "path": "README.md",
-      "sha256": "1a4c996a07ec9796ea633e905994962fed022ec0c5594f1ea9391e3da51bc8d8"
+      "sha256": "508343ae12be5996ab360c24d5cd8931a77c586687eb65cdaea33c0efe722729"
     },
     {
-      "bytes": 13215,
+      "bytes": 14280,
       "path": "tests/ClientBehaviorTest.php",
-      "sha256": "1e2e8ee1f780c5d78bc1b040cca540895f40183a541d7135a9f248adfa6e9f2c"
+      "sha256": "c1793468f8276fa1c3dbadf15d4cc761d4176590cbf8c8fced120342a64f85ce"
     },
     {
       "bytes": 900,
@@ -537,9 +567,9 @@
       "sha256": "8cc440dcd2bc98b9c169b75da2447622389613e318e5e7b1903ae18b4cd3b75f"
     },
     {
-      "bytes": 4183,
+      "bytes": 4253,
       "path": "tests/ContractCoverageTest.php",
-      "sha256": "cdbf6b59029c8501ae9b9d213821ca01fbad3aaa0ed7c37a74677c0a041ff22f"
+      "sha256": "09ab9102f1bba51eebf7b8cd58ced8f4a5daddfe21765265ac09c7974da3fc94"
     },
     {
       "bytes": 3532,
@@ -564,5 +594,5 @@
   ],
   "module_path": null,
   "package": "php",
-  "sdk_version": "0.1.0"
+  "sdk_version": "0.2.0"
 }

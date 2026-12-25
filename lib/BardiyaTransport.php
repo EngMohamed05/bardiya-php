@@ -208,6 +208,9 @@ final class BardiyaTransport
 
     public static function isReadPlanePath(string $path): bool
     {
+        if (str_ends_with($path, '/stream') || str_ends_with($path, '/integrity')) {
+            return false;
+        }
         foreach ([
             '/v1/tracking/sessions',
             '/v1/tracking/subscriptions',

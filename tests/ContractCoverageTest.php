@@ -42,6 +42,7 @@ final class ContractCoverageTest extends TestCase
         'getSession' => 'TrackingApi::getSession',
         'endSession' => 'TrackingApi::endSession',
         'getHistory' => 'TrackingApi::getHistory',
+        'getSessionIntegrity' => 'TrackingApi::getSessionIntegrity',
         'issueIngestToken' => 'ClientTokensApi::issueIngestToken',
         'sendLocation' => 'TrackingApi::sendLocation',
         'sendLocationBatch' => 'TrackingApi::sendLocationBatch',
@@ -75,7 +76,7 @@ final class ContractCoverageTest extends TestCase
         $mapped = array_keys(self::OPERATIONS);
         sort($mapped);
 
-        self::assertCount(39, $published);
+        self::assertCount(40, $published);
         self::assertSame($published, $mapped, 'the PHP SDK maps exactly the published operations');
 
         foreach (self::OPERATIONS as $operation => $target) {

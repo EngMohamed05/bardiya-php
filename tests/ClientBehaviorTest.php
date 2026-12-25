@@ -181,6 +181,23 @@ final class ClientBehaviorTest extends TestCase
         self::assertSame('snapshot', $frames[0]->type);
         self::assertSame('s:7', $frames[1]->id);
         self::assertSame(30.044437, $frames[1]->json()['latitude']);
+        // SSE stays on core base URL (never rewritten to read-api) and uses timeout=0.
+        self::assertSame('api.test', $this->mock->getLastRequest()->getUri()->getHost());
+        self::assertSame(0, $this->mock->getLastOptions()['timeout'] ?? null);
+    }
+
+    public function testDirectionsDeserializesEncodedPolylineGeometry(): void
+    {
+        $client = $this->client([
+            $this->json(200, '{"code":"Ok","profile":"driving","routes":[{"distance":1200,"duration":90,"geometry":"_p~iF~ps|U_ulLnnqC","legs":[]}],"waypoints":[]}'),
+        ]);
+        $req = new \BardiyaMap\Sdk\Model\DirectionsPublicRequest([
+            'origin' => new \BardiyaMap\Sdk\Model\Coordinate(['longitude' => 31.2357, 'latitude' => 30.0444]),
+            'destination' => new \BardiyaMap\Sdk\Model\Coordinate(['longitude' => 31.2400, 'latitude' => 30.0500]),
+            'geometries' => 'polyline',
+        ]);
+        $res = $client->directions()->directions($req);
+        self::assertSame('_p~iF~ps|U_ulLnnqC', $res->getRoutes()[0]->getGeometry());
     }
 
     public function testARejectedStreamRaisesATypedException(): void
